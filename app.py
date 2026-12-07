@@ -1,7 +1,7 @@
 """Occupancy & Revenue Forecast dashboard.
 
-Reads the tables exported by hotel_forecasting.ipynb (Section 13) from ./dashboard_data.
-No model is trained here, so the app starts instantly and needs only streamlit, pandas and plotly.
+Reads the tables and the cancellation model exported by hotel_forecasting.ipynb (Sections 13-14)
+from ./dashboard_data. No model is trained here, so the app starts instantly.
 """
 from __future__ import annotations
 
@@ -158,6 +158,8 @@ with st.sidebar:
     window = st.select_slider("Forecast window", options=[30, 60, 90], value=90,
                               format_func=lambda d: f"{d} days")
     show_interval = st.toggle(f"Show {META['interval_width']:.0%} prediction interval", value=True)
+    st.caption("Filters apply to the overview, forecast and analysis tabs. "
+               "The planning tools have their own inputs.")
     st.divider()
     st.markdown(
         f'<div class="note"><b>Data</b><br>{META["clean_rows"]:,} bookings · {META["room_nights"]:,} room-nights'
@@ -183,8 +185,10 @@ st.markdown(
     f'<div class="page-meta">{property_choice} · Forecast <b>{fmt_date(fc_start)} – {fmt_date(fc_end)}</b> '
     f'({window} days) · Based on history to {fmt_date(META["history_end"])}</div>', unsafe_allow_html=True)
 
-tab_overview, tab_forecast, tab_accuracy, tab_drivers, tab_actions, tab_method = st.tabs(
-    ["Overview", "Forecast detail", "Model accuracy", "Demand drivers", "Recommendations", "Methodology"])
+(tab_overview, tab_forecast, tab_plan, tab_price, tab_risk,
+ tab_accuracy, tab_drivers, tab_actions, tab_method) = st.tabs(
+    ["Overview", "Forecast detail", "Plan a date", "Price scenario", "Booking risk",
+     "Model accuracy", "Demand drivers", "Recommendations", "Methodology"])
 
 # --------------------------------------------------------------------------------------
 # Overview
@@ -304,6 +308,326 @@ with tab_forecast:
         })
     st.download_button("Download forecast (CSV)", table.to_csv(index=False).encode(),
                        file_name=f"forecast_{fc_start:%Y%m%d}_{window}d.csv", mime="text/csv")
+
+# --------------------------------------------------------------------------------------
+# Plan a date
+# --------------------------------------------------------------------------------------
+HIGH_DEMAND, LOW_DEMAND = 85, 60
+
+
+def demand_action(occ_pct: float) -> str:
+    """Commercial call for one night from its forecast occupancy."""
+    if occ_pct >= HIGH_DEMAND:
+        return "Raise rates"
+    if occ_pct < LOW_DEMAND:
+        return "Promote"
+    return "Hold rates"
+
+
+with tab_plan:
+    st.markdown('<div class="note">Pick a property and dates in the forecast period to get the expected demand, '
+                'the pricing call for each night and the housekeeping staff needed.</div>', unsafe_allow_html=True)
+    p1, p2, p3 = st.columns([1.2, 1.6, 1])
+    with p1:
+        plan_hotel = st.selectbox("Property", HOTELS, key="plan_hotel")
+    with p2:
+        plan_range = st.date_input("Dates", value=(fc_start.date(), (fc_start + pd.Timedelta(days=6)).date()),
+                                   min_value=fc_all["date"].min().date(), max_value=fc_all["date"].max().date(),
+                                   format="DD/MM/YYYY", key="plan_range")
+    with p3:
+        per_attendant = st.number_input("Rooms per housekeeper per day", min_value=8, max_value=24, value=14,
+                                        step=1, key="plan_attendant")
+    if not isinstance(plan_range, (tuple, list)) or len(plan_range) != 2:
+        st.info("Select an end date to complete the range.")
+    else:
+        d0, d1 = pd.Timestamp(plan_range[0]), pd.Timestamp(plan_range[1])
+        pf = fc_all[(fc_all["hotel"] == plan_hotel) & fc_all["date"].between(d0, d1)].copy()
+        pf["action"] = pf["predicted_occupancy_%"].map(demand_action)
+        pf["housekeepers"] = (pf["predicted_rooms"] / per_attendant).apply(lambda v: int(-(-v // 1)))
+        ly = D["daily"][(D["daily"]["hotel"] == plan_hotel) &
+                        D["daily"]["date"].between(d0 - pd.DateOffset(years=1), d1 - pd.DateOffset(years=1))]
+        n = len(pf)
+        rev, rev_ly = pf["predicted_revenue"].sum(), ly["revenue"].sum()
+        occ = pf["predicted_occupancy_%"].mean()
+        occ_ly = (ly["rooms_occupied"] / CAPACITY[plan_hotel] * 100).mean()
+        counts = pf["action"].value_counts()
+
+        k1, k2, k3, k4 = st.columns(4)
+        k1.markdown(kpi(f"Room revenue · {n} night{'s' if n != 1 else ''}", eur(rev),
+                        f"Range {eur(pf['revenue_lower'].sum())} – {eur(pf['revenue_upper'].sum())}"),
+                    unsafe_allow_html=True)
+        k2.markdown(kpi("Average occupancy", f"{occ:.1f}%", f"{occ - occ_ly:+.1f} pts vs same dates last year"),
+                    unsafe_allow_html=True)
+        k3.markdown(kpi("Housekeepers per day", f"{pf['housekeepers'].min()}–{pf['housekeepers'].max()}",
+                        f"{pf['housekeepers'].sum():,} shifts in total"), unsafe_allow_html=True)
+        main_call = counts.idxmax()
+        k4.markdown(kpi("Pricing call", main_call,
+                        " · ".join(f"{counts.get(a, 0)} {a.lower()}" for a in ["Raise rates", "Hold rates", "Promote"])),
+                    unsafe_allow_html=True)
+
+        fig = go.Figure()
+        fig.add_hrect(y0=HIGH_DEMAND, y1=105, fillcolor="rgba(37,125,224,0.06)", line_width=0)
+        fig.add_hrect(y0=0, y1=LOW_DEMAND, fillcolor="rgba(244,114,48,0.07)", line_width=0)
+        fig.add_trace(go.Bar(x=pf["date"], y=pf["predicted_occupancy_%"], name="Forecast occupancy",
+                             marker=dict(color=HOTEL_COLORS[plan_hotel], line=dict(color="white", width=1)),
+                             customdata=pf[["action", "predicted_rooms", "housekeepers"]],
+                             hovertemplate="%{x|%a %d %b}<br>Occupancy %{y:.1f}%<br>Rooms %{customdata[1]:.0f}"
+                                           "<br>%{customdata[0]} · %{customdata[2]} housekeepers<extra></extra>"))
+        for y, label in [(HIGH_DEMAND, "High demand ≥85%"), (LOW_DEMAND, "Low demand <60%")]:
+            fig.add_hline(y=y, line=dict(color="#9aa0a8", width=1, dash="dot"))
+            fig.add_annotation(x=1, xref="paper", y=y, text=label, showarrow=False, xanchor="right",
+                               yanchor="bottom", font=dict(size=11, color=INK), bgcolor="rgba(255,255,255,0.9)",
+                               borderpad=2)
+        fig.update_yaxes(range=[0, 105])
+        chart(style_fig(fig, 320, "Occupancy (% of capacity)", hover="closest", legend=False))
+
+        st.dataframe(
+            pf[["date", "predicted_occupancy_%", "predicted_rooms", "predicted_revenue", "predicted_adr",
+                "action", "housekeepers"]].assign(predicted_revenue=lambda d: d["predicted_revenue"].round().astype(int)),
+            hide_index=True, use_container_width=True,
+            column_config={"date": st.column_config.DateColumn("Date", format="ddd D MMM YYYY"),
+                           "predicted_occupancy_%": st.column_config.NumberColumn("Occupancy", format="%.1f%%"),
+                           "predicted_rooms": st.column_config.NumberColumn("Rooms", format="%.0f"),
+                           "predicted_revenue": st.column_config.NumberColumn("Revenue (€)", format="localized"),
+                           "predicted_adr": st.column_config.NumberColumn("ADR (€)", format="%.2f"),
+                           "action": "Pricing call", "housekeepers": "Housekeepers"})
+        st.markdown(f'<div class="note">Pricing call: raise rates at ≥{HIGH_DEMAND}% forecast occupancy, promote '
+                    f'below {LOW_DEMAND}%, otherwise hold. Housekeepers = forecast rooms ÷ rooms per housekeeper, '
+                    'rounded up.</div>', unsafe_allow_html=True)
+
+# --------------------------------------------------------------------------------------
+# Price scenario
+# --------------------------------------------------------------------------------------
+with tab_price:
+    st.markdown('<div class="note">Test a rate change against the forecast. The data contains no record of how '
+                'guests react to price, so the effect on demand comes from the <b>price sensitivity</b> you set: '
+                '−0.6 means a 10% price rise loses about 6% of room-nights. Treat results as a scenario, '
+                'not a prediction.</div>', unsafe_allow_html=True)
+    s1, s2, s3, s4 = st.columns([1.1, 1.6, 1.2, 1.2])
+    with s1:
+        sc_hotel = st.selectbox("Property", ["Both properties"] + HOTELS, key="sc_hotel")
+    with s2:
+        sc_range = st.date_input("Dates", value=(fc_all["date"].min().date(), fc_all["date"].max().date()),
+                                 min_value=fc_all["date"].min().date(), max_value=fc_all["date"].max().date(),
+                                 format="DD/MM/YYYY", key="sc_range")
+    with s3:
+        price_change = st.slider("Rate change", -30, 30, 10, step=1, format="%+d%%", key="sc_price")
+    with s4:
+        elasticity = st.slider("Price sensitivity", -2.0, 0.0, -0.6, step=0.1, key="sc_elast",
+                               help="% change in room-nights for a 1% change in rate. Typical hotel estimates "
+                                    "fall between -0.4 and -1.2.")
+    target_nights = st.radio("Apply the change to", ["All nights", "High-demand nights only (≥85%)",
+                                                     "Low-demand nights only (<60%)"], horizontal=True,
+                             key="sc_target")
+    if not isinstance(sc_range, (tuple, list)) or len(sc_range) != 2:
+        st.info("Select an end date to complete the range.")
+    else:
+        sc_hotels = HOTELS if sc_hotel == "Both properties" else [sc_hotel]
+        d0, d1 = pd.Timestamp(sc_range[0]), pd.Timestamp(sc_range[1])
+        sf = fc_all[fc_all["hotel"].isin(sc_hotels) & fc_all["date"].between(d0, d1)].copy()
+        max_rooms = D["daily"].groupby("hotel")["rooms_occupied"].max()
+        if target_nights.startswith("High"):
+            applies = sf["predicted_occupancy_%"] >= HIGH_DEMAND
+        elif target_nights.startswith("Low"):
+            applies = sf["predicted_occupancy_%"] < LOW_DEMAND
+        else:
+            applies = pd.Series(True, index=sf.index)
+        factor = 1 + price_change / 100
+        demand_mult = factor ** elasticity
+        uncapped = sf["predicted_rooms"] * demand_mult
+        cap = sf["hotel"].map(max_rooms)
+        sf["scenario_rooms"] = sf["predicted_rooms"].where(~applies, uncapped.clip(upper=cap))
+        sf["scenario_adr"] = sf["predicted_adr"].where(~applies, sf["predicted_adr"] * factor)
+        sf["scenario_revenue"] = sf["scenario_rooms"] * sf["scenario_adr"]
+        capped = int((applies & (uncapped > cap)).sum())
+
+        base_rev, sc_rev = sf["predicted_revenue"].sum(), sf["scenario_revenue"].sum()
+        base_rooms, sc_rooms = sf["predicted_rooms"].sum(), sf["scenario_rooms"].sum()
+        r1, r2, r3, r4 = st.columns(4)
+        r1.markdown(kpi("Scenario room revenue", eur(sc_rev), delta_html((sc_rev / base_rev - 1) * 100, "vs forecast")),
+                    unsafe_allow_html=True)
+        diff = sc_rev - base_rev
+        r2.markdown(kpi("Revenue impact", f"{'+' if diff >= 0 else '−'}{eur(abs(diff))}",
+                        f"Forecast {eur(base_rev)}"), unsafe_allow_html=True)
+        r3.markdown(kpi("Room-nights", f"{sc_rooms:,.0f}", delta_html((sc_rooms / base_rooms - 1) * 100, "vs forecast")),
+                    unsafe_allow_html=True)
+        r4.markdown(kpi("Nights affected", f"{int(applies.sum())}",
+                        f"of {len(sf)} property-nights · {capped} at capacity"), unsafe_allow_html=True)
+
+        daily_sc = sf.groupby("date")[["predicted_revenue", "scenario_revenue"]].sum().reset_index()
+        fig = go.Figure()
+        fig.add_trace(go.Scatter(x=daily_sc["date"], y=daily_sc["predicted_revenue"], name="Forecast",
+                                 line=dict(color="#9aa0a8", width=1.6)))
+        fig.add_trace(go.Scatter(x=daily_sc["date"], y=daily_sc["scenario_revenue"], name="Scenario",
+                                 line=dict(color="#1d4f91", width=2.2)))
+        chart(style_fig(fig, 320, "Room revenue per night (EUR)"))
+
+        if elasticity > -1 and price_change > 0:
+            msg = ("With sensitivity weaker than −1, a rate rise loses proportionally fewer guests than it gains in "
+                   "price, so revenue rises; the room-nights given up also reduce housekeeping and variable costs.")
+        elif elasticity < -1 and price_change > 0:
+            msg = ("With sensitivity stronger than −1, guests are price-sensitive enough that a rate rise loses "
+                   "revenue. Consider targeting only high-demand nights.")
+        elif price_change < 0:
+            msg = (f"A rate cut only adds revenue if demand responds strongly; it cannot add rooms on nights already "
+                   f"at capacity ({capped} night{'s' if capped != 1 else ''} in this scenario).")
+        else:
+            msg = "No rate change applied."
+        insight(msg)
+
+# --------------------------------------------------------------------------------------
+# Booking risk
+# --------------------------------------------------------------------------------------
+CANCEL_LABELS = {
+    "lead_time": "Lead time", "arrival_month": "Arrival month", "arrival_week": "Arrival week",
+    "stays_in_weekend_nights": "Weekend nights", "stays_in_week_nights": "Weeknights", "adults": "Adults",
+    "children": "Children", "babies": "Babies", "is_repeated_guest": "Repeat guest",
+    "previous_cancellations": "Previous cancellations", "previous_bookings_not_canceled": "Previous completed stays",
+    "days_in_waiting_list": "Days on waiting list", "adr": "Nightly rate", "required_car_parking_spaces": "Parking",
+    "total_of_special_requests": "Special requests", "hotel": "Property", "meal": "Meal plan",
+    "market_segment": "Market segment", "distribution_channel": "Channel", "reserved_room_type": "Room type",
+    "deposit_type": "Deposit", "customer_type": "Customer type", "country": "Country"}
+MEAL_LABELS = {"BB": "Bed & breakfast", "HB": "Half board", "FB": "Full board", "SC": "Room only",
+               "Undefined": "Not specified"}
+
+
+@st.cache_resource(show_spinner=False)
+def load_cancel_model():
+    """Load the LightGBM booster and its metadata exported by the notebook (Section 14)."""
+    import lightgbm as lgb
+    meta = json.loads((DATA_DIR / "cancel_model_meta.json").read_text())
+    return lgb.Booster(model_file=str(DATA_DIR / "cancel_model.txt")), meta
+
+
+with tab_risk:
+    if not (DATA_DIR / "cancel_model.txt").exists():
+        st.error("Cancellation model not found. Run Section 14 of hotel_forecasting.ipynb.")
+    else:
+        booster, cm = load_cancel_model()
+        lv = cm["levels"]
+        st.markdown(
+            f'<div class="note">Enter a booking to estimate how likely it is to be cancelled. The model was trained on '
+            f'booking-time information only and tested on bookings it had not seen '
+            f'({cm["metrics"]["test_period"]}): <b>AUC {cm["metrics"]["auc"]:.2f}</b>, '
+            f'<b>{cm["metrics"]["accuracy"] * 100:.0f}%</b> of bookings classified correctly.</div>',
+            unsafe_allow_html=True)
+
+        form_col, result_col = st.columns([1.25, 1], gap="large")
+        with form_col:
+            st.markdown("### Stay")
+            f1, f2, f3 = st.columns(3)
+            b_hotel = f1.selectbox("Property", lv["hotel"], key="b_hotel")
+            b_arrival = f2.date_input("Arrival date", value=pd.Timestamp("2017-10-14").date(),
+                                      format="DD/MM/YYYY", key="b_arrival")
+            b_lead = f3.number_input("Days booked in advance", 0, 740, 60, key="b_lead")
+            f4, f5, f6 = st.columns(3)
+            b_wkend = f4.number_input("Weekend nights", 0, 19, 1, key="b_wkend")
+            b_wk = f5.number_input("Weeknights", 0, 50, 2, key="b_wk")
+            b_room = f6.selectbox("Room type", lv["reserved_room_type"],
+                                  index=lv["reserved_room_type"].index("A"), key="b_room")
+            st.markdown("### Guests")
+            g1, g2, g3, g4 = st.columns(4)
+            b_adults = g1.number_input("Adults", 1, 10, 2, key="b_adults")
+            b_children = g2.number_input("Children", 0, 10, 0, key="b_children")
+            b_babies = g3.number_input("Babies", 0, 10, 0, key="b_babies")
+            b_country = g4.selectbox("Country", lv["country"], index=lv["country"].index("PRT"), key="b_country",
+                                     help="ISO country code. Countries outside the 15 most common are grouped as Other.")
+            st.markdown("### Booking terms")
+            t1, t2, t3 = st.columns(3)
+            b_segment = t1.selectbox("Market segment", lv["market_segment"],
+                                     index=lv["market_segment"].index("Online TA"), key="b_segment")
+            b_channel = t2.selectbox("Channel", lv["distribution_channel"],
+                                     index=lv["distribution_channel"].index("TA/TO"), key="b_channel")
+            b_customer = t3.selectbox("Customer type", lv["customer_type"],
+                                      index=lv["customer_type"].index("Transient"), key="b_customer")
+            t4, t5, t6 = st.columns(3)
+            b_deposit = t4.selectbox("Deposit", lv["deposit_type"], index=lv["deposit_type"].index("No Deposit"),
+                                     key="b_deposit")
+            b_meal = t5.selectbox("Meal plan", lv["meal"], index=lv["meal"].index("BB"),
+                                  format_func=lambda m: MEAL_LABELS.get(m, m), key="b_meal")
+            b_adr = t6.number_input("Nightly rate (€)", 0.0, 1000.0, 110.0, step=5.0, key="b_adr")
+            st.markdown("### Guest history and requests")
+            h1, h2, h3 = st.columns(3)
+            b_repeat = h1.selectbox("Repeat guest", ["No", "Yes"], key="b_repeat")
+            b_prev_c = h2.number_input("Previous cancellations", 0, 30, 0, key="b_prev_c")
+            b_prev_ok = h3.number_input("Previous completed stays", 0, 80, 0, key="b_prev_ok")
+            h4, h5, h6 = st.columns(3)
+            b_requests = h4.number_input("Special requests", 0, 5, 0, key="b_requests")
+            b_parking = h5.number_input("Parking spaces", 0, 3, 0, key="b_parking")
+            b_wait = h6.number_input("Days on waiting list", 0, 400, 0, key="b_wait")
+
+        arrival = pd.Timestamp(b_arrival)
+        row = {"lead_time": b_lead, "arrival_month": arrival.month, "arrival_week": int(arrival.isocalendar().week),
+               "stays_in_weekend_nights": b_wkend, "stays_in_week_nights": b_wk, "adults": b_adults,
+               "children": b_children, "babies": b_babies, "is_repeated_guest": int(b_repeat == "Yes"),
+               "previous_cancellations": b_prev_c, "previous_bookings_not_canceled": b_prev_ok,
+               "days_in_waiting_list": b_wait, "adr": b_adr, "required_car_parking_spaces": b_parking,
+               "total_of_special_requests": b_requests}
+        cats = {"hotel": b_hotel, "meal": b_meal, "market_segment": b_segment, "distribution_channel": b_channel,
+                "reserved_room_type": b_room, "deposit_type": b_deposit, "customer_type": b_customer,
+                "country": b_country}
+        for c, v in cats.items():
+            row[c] = lv[c].index(v)
+        X = pd.DataFrame([row])[cm["numeric"] + cm["categorical"]].astype(float)
+        prob = float(booster.predict(X)[0])
+        contrib = pd.Series(booster.predict(X, pred_contrib=True)[0][:-1], index=X.columns)
+
+        th = cm["thresholds"]
+        if prob >= th["high"]:
+            band, band_color = "High risk", "#b42318"
+            action_text = ("Require a non-refundable deposit or pre-payment, or send a re-confirmation request "
+                           "30 days before arrival. Count this room in the overbooking allowance.")
+        elif prob >= th["medium"]:
+            band, band_color = "Medium risk", "#b54708"
+            action_text = ("Send a re-confirmation 30 days before arrival and offer a small incentive to pre-pay "
+                           "(for example breakfast or late check-out).")
+        else:
+            band, band_color = "Low risk", "#067647"
+            action_text = "Confirm as normal. No deposit or overbooking cover needed."
+        nights = b_wkend + b_wk
+        at_risk = prob * b_adr * nights
+        base = cm["base_rate_by_hotel"][b_hotel]
+
+        with result_col:
+            st.markdown("### Assessment")
+            st.markdown(
+                f'<div class="kpi"><div class="kpi-label">Probability of cancellation</div>'
+                f'<div class="kpi-value" style="font-size:40px">{prob * 100:.0f}%</div>'
+                f'<div style="margin:10px 0 6px;height:8px;border-radius:4px;background:{GRID};position:relative">'
+                f'<div style="width:{prob * 100:.1f}%;height:8px;border-radius:4px;background:{band_color}"></div>'
+                f'<div style="position:absolute;left:{th["medium"] * 100}%;top:-3px;width:1px;height:14px;background:#9aa0a8"></div>'
+                f'<div style="position:absolute;left:{th["high"] * 100}%;top:-3px;width:1px;height:14px;background:#9aa0a8"></div></div>'
+                f'<div class="kpi-sub"><span style="color:{band_color};font-weight:600">{band}</span> · '
+                f'{b_hotel} average {base:.0f}% · revenue at risk €{at_risk:,.0f}</div></div>',
+                unsafe_allow_html=True)
+            st.markdown(f'<div class="action" style="margin-top:14px"><div class="action-num">RECOMMENDED ACTION</div>'
+                        f'<div class="action-body" style="margin-top:4px">{action_text}</div></div>',
+                        unsafe_allow_html=True)
+
+            st.markdown("### Why")
+            top = contrib.reindex(contrib.abs().sort_values(ascending=False).index).head(7)[::-1]
+            values = {**{c: row[c] for c in cm["numeric"]}, **cats}
+
+            def describe(f):
+                v = values[f]
+                if f == "meal":
+                    v = MEAL_LABELS.get(v, v)
+                elif f == "adr":
+                    v = f"€{v:,.0f}"
+                elif f == "is_repeated_guest":
+                    v = "Yes" if v else "No"
+                elif isinstance(v, float) and v.is_integer():
+                    v = int(v)
+                return f"{CANCEL_LABELS.get(f, f)}: {v}"
+
+            fig = go.Figure(go.Bar(
+                x=top.values, y=[describe(f) for f in top.index], orientation="h",
+                marker=dict(color=["#b42318" if v > 0 else "#257de0" for v in top.values]),
+                hovertemplate="%{x:+.2f} log-odds<extra></extra>"))
+            fig.add_vline(x=0, line=dict(color="#9aa0a8", width=1))
+            chart(style_fig(fig, 300, "", "← lowers risk      raises risk →", hover="closest", legend=False))
+            st.markdown('<div class="note">Bars show how much each input pushes this booking\'s risk up (red) or '
+                        'down (blue) compared with an average booking.</div>', unsafe_allow_html=True)
 
 # --------------------------------------------------------------------------------------
 # Model accuracy

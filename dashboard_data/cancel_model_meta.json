@@ -1,0 +1,135 @@
+{
+  "categorical": [
+    "hotel",
+    "meal",
+    "market_segment",
+    "distribution_channel",
+    "reserved_room_type",
+    "deposit_type",
+    "customer_type",
+    "country"
+  ],
+  "numeric": [
+    "lead_time",
+    "arrival_month",
+    "arrival_week",
+    "stays_in_weekend_nights",
+    "stays_in_week_nights",
+    "adults",
+    "children",
+    "babies",
+    "is_repeated_guest",
+    "previous_cancellations",
+    "previous_bookings_not_canceled",
+    "days_in_waiting_list",
+    "adr",
+    "required_car_parking_spaces",
+    "total_of_special_requests"
+  ],
+  "levels": {
+    "hotel": [
+      "City Hotel",
+      "Resort Hotel"
+    ],
+    "meal": [
+      "BB",
+      "FB",
+      "HB",
+      "SC",
+      "Undefined"
+    ],
+    "market_segment": [
+      "Aviation",
+      "Complementary",
+      "Corporate",
+      "Direct",
+      "Groups",
+      "Offline TA/TO",
+      "Online TA",
+      "Undefined"
+    ],
+    "distribution_channel": [
+      "Corporate",
+      "Direct",
+      "GDS",
+      "TA/TO",
+      "Undefined"
+    ],
+    "reserved_room_type": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "L"
+    ],
+    "deposit_type": [
+      "No Deposit",
+      "Non Refund",
+      "Refundable"
+    ],
+    "customer_type": [
+      "Contract",
+      "Group",
+      "Transient",
+      "Transient-Party"
+    ],
+    "country": [
+      "AUT",
+      "BEL",
+      "BRA",
+      "CHE",
+      "CN",
+      "DEU",
+      "ESP",
+      "FRA",
+      "GBR",
+      "IRL",
+      "ITA",
+      "NLD",
+      "PRT",
+      "SWE",
+      "USA",
+      "Other"
+    ]
+  },
+  "metrics": {
+    "train_rows": 86430,
+    "test_rows": 32778,
+    "test_period": "01 Mar 2017 - 31 Aug 2017",
+    "auc": 0.8698,
+    "accuracy": 0.7822,
+    "precision": 0.7889,
+    "recall": 0.6228,
+    "brier": 0.1495,
+    "base_rate": 0.4005
+  },
+  "ranges": {
+    "lead_time": {
+      "min": 0.0,
+      "p99": 444.0,
+      "median": 69.0
+    },
+    "adr": {
+      "min": 0.0,
+      "p99": 252.0,
+      "median": 94.95
+    },
+    "days_in_waiting_list": {
+      "min": 0.0,
+      "p99": 75.0,
+      "median": 0.0
+    }
+  },
+  "base_rate_by_hotel": {
+    "City Hotel": 41.8,
+    "Resort Hotel": 27.8
+  },
+  "thresholds": {
+    "medium": 0.2,
+    "high": 0.5
+  }
+}
