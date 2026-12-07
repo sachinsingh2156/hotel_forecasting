@@ -1,0 +1,7 @@
+hotel,month,fc_room_nights,fc_revenue,fc_avg_occupancy_pct,ly_room_nights,ly_revenue,revenue_vs_ly_%
+City Hotel,2017-09,6509.4,851869.6,96.9,6451,773244.9,10.2
+City Hotel,2017-10,6363.4,789418.6,91.6,6456,723763.3,9.1
+City Hotel,2017-11,5162.2,593348.6,79.5,5240,510731.4,16.2
+Resort Hotel,2017-09,5328.3,586109.7,96.5,5405,535535.3,9.4
+Resort Hotel,2017-10,5326.7,392370.0,93.4,5373,370739.9,5.8
+Resort Hotel,2017-11,3902.1,230107.6,73.1,4052,212374.4,8.3

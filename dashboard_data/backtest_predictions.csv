@@ -1,0 +1,1801 @@
+hotel,target,model,date,actual,yhat
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-03,214.0,205.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-04,199.0,154.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-05,216.0,219.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-06,219.0,214.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-07,219.0,177.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-08,217.0,164.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-09,217.0,208.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-10,212.0,216.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-11,188.0,172.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-12,200.0,137.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-13,203.0,153.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-14,216.0,189.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-15,217.0,217.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-16,214.0,198.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-17,212.0,214.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-18,192.0,208.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-19,204.0,203.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-20,218.0,206.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-21,222.0,192.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-22,212.0,146.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-23,205.0,222.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-24,205.0,224.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-25,211.0,161.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-26,224.0,184.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-27,198.0,204.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-28,214.0,201.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-29,213.0,209.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-06-30,212.0,210.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-01,216.0,187.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-02,201.0,193.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-03,208.0,207.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-04,220.0,213.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-05,224.0,220.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-06,217.0,214.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-07,220.0,216.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-08,221.0,210.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-09,219.0,215.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-10,221.0,219.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-11,219.0,215.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-12,225.0,223.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-13,224.0,221.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-14,222.0,221.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-15,213.0,221.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-16,215.0,204.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-17,223.0,215.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-18,223.0,212.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-19,223.0,201.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-20,223.0,222.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-21,214.0,217.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-22,220.0,214.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-23,220.0,200.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-24,211.0,214.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-25,223.0,221.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-26,218.0,217.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-27,222.0,212.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-28,219.0,199.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-29,210.0,216.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-30,191.0,211.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-07-31,215.0,192.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-01,210.0,218.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-02,223.0,218.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-03,221.0,223.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-04,223.0,219.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-05,212.0,222.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-06,216.0,216.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-07,223.0,218.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-08,225.0,222.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-09,222.0,223.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-10,222.0,224.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-11,222.0,225.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-12,225.0,226.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-13,208.0,225.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-14,223.0,212.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-15,218.0,223.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-16,220.0,224.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-17,221.0,222.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-18,222.0,225.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-19,217.0,214.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-20,220.0,219.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-21,222.0,224.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-22,222.0,222.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-23,223.0,208.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-24,222.0,221.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-25,221.0,222.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-26,223.0,217.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-27,193.0,218.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-28,213.0,218.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-29,212.0,202.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-30,202.0,206.0
+City Hotel,rooms_occupied,Seasonal Naive,2017-08-31,223.0,221.0
+City Hotel,rooms_occupied,Naive + Drift,2017-06-03,214.0,217.93582887700532
+City Hotel,rooms_occupied,Naive + Drift,2017-06-04,199.0,163.7176470588235
+City Hotel,rooms_occupied,Naive + Drift,2017-06-05,216.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-06-06,219.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-06-07,219.0,188.16898395721924
+City Hotel,rooms_occupied,Naive + Drift,2017-06-08,217.0,174.34866310160427
+City Hotel,rooms_occupied,Naive + Drift,2017-06-09,217.0,221.12513368983954
+City Hotel,rooms_occupied,Naive + Drift,2017-06-10,212.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-06-11,188.0,182.85347593582887
+City Hotel,rooms_occupied,Naive + Drift,2017-06-12,200.0,145.64491978609624
+City Hotel,rooms_occupied,Naive + Drift,2017-06-13,203.0,162.65454545454543
+City Hotel,rooms_occupied,Naive + Drift,2017-06-14,216.0,200.92620320855613
+City Hotel,rooms_occupied,Naive + Drift,2017-06-15,217.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-06-16,214.0,210.4941176470588
+City Hotel,rooms_occupied,Naive + Drift,2017-06-17,212.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-06-18,192.0,221.12513368983954
+City Hotel,rooms_occupied,Naive + Drift,2017-06-19,204.0,215.80962566844917
+City Hotel,rooms_occupied,Naive + Drift,2017-06-20,218.0,218.9989304812834
+City Hotel,rooms_occupied,Naive + Drift,2017-06-21,222.0,204.11550802139035
+City Hotel,rooms_occupied,Naive + Drift,2017-06-22,212.0,155.2128342245989
+City Hotel,rooms_occupied,Naive + Drift,2017-06-23,205.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-06-24,205.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-06-25,211.0,171.15935828877005
+City Hotel,rooms_occupied,Naive + Drift,2017-06-26,224.0,195.61069518716576
+City Hotel,rooms_occupied,Naive + Drift,2017-06-27,198.0,216.87272727272725
+City Hotel,rooms_occupied,Naive + Drift,2017-06-28,214.0,213.68342245989302
+City Hotel,rooms_occupied,Naive + Drift,2017-06-29,213.0,222.18823529411762
+City Hotel,rooms_occupied,Naive + Drift,2017-06-30,212.0,223.2513368983957
+City Hotel,rooms_occupied,Naive + Drift,2017-07-01,216.0,198.79999999999998
+City Hotel,rooms_occupied,Naive + Drift,2017-07-02,201.0,205.17860962566843
+City Hotel,rooms_occupied,Naive + Drift,2017-07-03,208.0,220.06203208556147
+City Hotel,rooms_occupied,Naive + Drift,2017-07-04,220.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-07-05,224.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-07-06,217.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-07-07,220.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-07-08,221.0,223.2513368983957
+City Hotel,rooms_occupied,Naive + Drift,2017-07-09,219.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-07-10,221.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-07-11,219.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-07-12,225.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-07-13,224.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-07-14,222.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-07-15,213.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-07-16,215.0,216.87272727272725
+City Hotel,rooms_occupied,Naive + Drift,2017-07-17,223.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-07-18,223.0,225.37754010695184
+City Hotel,rooms_occupied,Naive + Drift,2017-07-19,223.0,213.68342245989302
+City Hotel,rooms_occupied,Naive + Drift,2017-07-20,223.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-07-21,214.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-07-22,220.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-07-23,220.0,212.62032085561495
+City Hotel,rooms_occupied,Naive + Drift,2017-07-24,211.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-07-25,223.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-07-26,218.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-07-27,222.0,225.37754010695184
+City Hotel,rooms_occupied,Naive + Drift,2017-07-28,219.0,211.55721925133687
+City Hotel,rooms_occupied,Naive + Drift,2017-07-29,210.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-07-30,191.0,224.31443850267377
+City Hotel,rooms_occupied,Naive + Drift,2017-07-31,215.0,204.11550802139035
+City Hotel,rooms_occupied,Naive + Drift,2017-08-01,210.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-02,223.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-03,221.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-04,223.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-05,212.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-06,216.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-07,223.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-08,225.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-09,222.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-10,222.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-11,222.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-12,225.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-13,208.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-14,223.0,225.37754010695184
+City Hotel,rooms_occupied,Naive + Drift,2017-08-15,218.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-16,220.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-17,221.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-18,222.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-19,217.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-20,220.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-21,222.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-22,222.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-23,223.0,221.12513368983954
+City Hotel,rooms_occupied,Naive + Drift,2017-08-24,222.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-25,221.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-26,223.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-27,193.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-28,213.0,226.0
+City Hotel,rooms_occupied,Naive + Drift,2017-08-29,212.0,214.7465240641711
+City Hotel,rooms_occupied,Naive + Drift,2017-08-30,202.0,218.9989304812834
+City Hotel,rooms_occupied,Naive + Drift,2017-08-31,223.0,226.0
+City Hotel,rooms_occupied,Prophet,2017-06-03,214.0,217.03270630661996
+City Hotel,rooms_occupied,Prophet,2017-06-04,199.0,191.20778349599527
+City Hotel,rooms_occupied,Prophet,2017-06-05,216.0,200.01622437975962
+City Hotel,rooms_occupied,Prophet,2017-06-06,219.0,199.61383572212935
+City Hotel,rooms_occupied,Prophet,2017-06-07,219.0,200.75888607484586
+City Hotel,rooms_occupied,Prophet,2017-06-08,217.0,199.67015720389932
+City Hotel,rooms_occupied,Prophet,2017-06-09,217.0,204.07817445744828
+City Hotel,rooms_occupied,Prophet,2017-06-10,212.0,236.29312424100075
+City Hotel,rooms_occupied,Prophet,2017-06-11,188.0,182.33722678852746
+City Hotel,rooms_occupied,Prophet,2017-06-12,200.0,192.7343298497396
+City Hotel,rooms_occupied,Prophet,2017-06-13,203.0,194.12152546399733
+City Hotel,rooms_occupied,Prophet,2017-06-14,216.0,197.23302131712504
+City Hotel,rooms_occupied,Prophet,2017-06-15,217.0,209.7872853905738
+City Hotel,rooms_occupied,Prophet,2017-06-16,214.0,204.81520809438976
+City Hotel,rooms_occupied,Prophet,2017-06-17,212.0,209.80573182737376
+City Hotel,rooms_occupied,Prophet,2017-06-18,192.0,187.37069503679933
+City Hotel,rooms_occupied,Prophet,2017-06-19,204.0,199.83475430962795
+City Hotel,rooms_occupied,Prophet,2017-06-20,218.0,203.12218608603212
+City Hotel,rooms_occupied,Prophet,2017-06-21,222.0,207.9316111209761
+City Hotel,rooms_occupied,Prophet,2017-06-22,212.0,210.37405717191305
+City Hotel,rooms_occupied,Prophet,2017-06-23,205.0,218.11081026482975
+City Hotel,rooms_occupied,Prophet,2017-06-24,205.0,223.92542416203835
+City Hotel,rooms_occupied,Prophet,2017-06-25,211.0,201.91615634692982
+City Hotel,rooms_occupied,Prophet,2017-06-26,224.0,214.49194032923768
+City Hotel,rooms_occupied,Prophet,2017-06-27,198.0,217.5007434185269
+City Hotel,rooms_occupied,Prophet,2017-06-28,214.0,221.6633186550147
+City Hotel,rooms_occupied,Prophet,2017-06-29,213.0,223.0999463920314
+City Hotel,rooms_occupied,Prophet,2017-06-30,212.0,229.50991905479682
+City Hotel,rooms_occupied,Prophet,2017-07-01,216.0,233.70056847809454
+City Hotel,rooms_occupied,Prophet,2017-07-02,201.0,209.77273982320517
+City Hotel,rooms_occupied,Prophet,2017-07-03,208.0,220.28706806840037
+City Hotel,rooms_occupied,Prophet,2017-07-04,220.0,221.07864891105524
+City Hotel,rooms_occupied,Prophet,2017-07-05,224.0,222.94792591624974
+City Hotel,rooms_occupied,Prophet,2017-07-06,217.0,222.07437094866648
+City Hotel,rooms_occupied,Prophet,2017-07-07,220.0,226.23606751790007
+City Hotel,rooms_occupied,Prophet,2017-07-08,221.0,228.29447348291185
+City Hotel,rooms_occupied,Prophet,2017-07-09,219.0,202.37194294215982
+City Hotel,rooms_occupied,Prophet,2017-07-10,221.0,211.1876412733333
+City Hotel,rooms_occupied,Prophet,2017-07-11,219.0,210.5582102546439
+City Hotel,rooms_occupied,Prophet,2017-07-12,225.0,211.34583055258162
+City Hotel,rooms_occupied,Prophet,2017-07-13,224.0,209.75924192327201
+City Hotel,rooms_occupied,Prophet,2017-07-14,222.0,213.6141779727408
+City Hotel,rooms_occupied,Prophet,2017-07-15,213.0,215.77494961216124
+City Hotel,rooms_occupied,Prophet,2017-07-16,215.0,190.32540355237055
+City Hotel,rooms_occupied,Prophet,2017-07-17,223.0,200.07612930995913
+City Hotel,rooms_occupied,Prophet,2017-07-18,223.0,200.75299022886483
+City Hotel,rooms_occupied,Prophet,2017-07-19,223.0,203.20439798492362
+City Hotel,rooms_occupied,Prophet,2017-07-20,223.0,203.59181576935913
+City Hotel,rooms_occupied,Prophet,2017-07-21,214.0,209.69323224084516
+City Hotel,rooms_occupied,Prophet,2017-07-22,220.0,214.30373441519959
+City Hotel,rooms_occupied,Prophet,2017-07-23,220.0,191.4019888760192
+City Hotel,rooms_occupied,Prophet,2017-07-24,211.0,203.83068286770242
+City Hotel,rooms_occupied,Prophet,2017-07-25,223.0,207.17466180432243
+City Hotel,rooms_occupied,Prophet,2017-07-26,218.0,212.2289029096399
+City Hotel,rooms_occupied,Prophet,2017-07-27,222.0,215.07969025243708
+City Hotel,rooms_occupied,Prophet,2017-07-28,219.0,223.4519822578841
+City Hotel,rooms_occupied,Prophet,2017-07-29,210.0,230.06946726795096
+City Hotel,rooms_occupied,Prophet,2017-07-30,191.0,208.81668341244804
+City Hotel,rooms_occupied,Prophet,2017-07-31,215.0,222.59242726683783
+City Hotel,rooms_occupied,Prophet,2017-08-01,210.0,226.87685488160986
+City Hotel,rooms_occupied,Prophet,2017-08-02,223.0,232.45915223419323
+City Hotel,rooms_occupied,Prophet,2017-08-03,221.0,235.40804813923552
+City Hotel,rooms_occupied,Prophet,2017-08-04,223.0,243.46144723655402
+City Hotel,rooms_occupied,Prophet,2017-08-05,212.0,249.34409236637606
+City Hotel,rooms_occupied,Prophet,2017-08-06,216.0,226.92325325550846
+City Hotel,rooms_occupied,Prophet,2017-08-07,223.0,239.2328985955765
+City Hotel,rooms_occupied,Prophet,2017-08-08,225.0,241.7274860079914
+City Hotel,rooms_occupied,Prophet,2017-08-09,222.0,245.26705044588263
+City Hotel,rooms_occupied,Prophet,2017-08-10,222.0,245.97483837501292
+City Hotel,rooms_occupied,Prophet,2017-08-11,222.0,251.6671168331179
+City Hotel,rooms_occupied,Prophet,2017-08-12,225.0,255.12654185144683
+City Hotel,rooms_occupied,Prophet,2017-08-13,208.0,230.24975993266267
+City Hotel,rooms_occupied,Prophet,2017-08-14,223.0,240.24098138030394
+City Hotel,rooms_occupied,Prophet,2017-08-15,218.0,264.05748980348585
+City Hotel,rooms_occupied,Prophet,2017-08-16,220.0,242.12119483853655
+City Hotel,rooms_occupied,Prophet,2017-08-17,221.0,241.12369390221056
+City Hotel,rooms_occupied,Prophet,2017-08-18,222.0,245.4357928224073
+City Hotel,rooms_occupied,Prophet,2017-08-19,217.0,247.86738223084438
+City Hotel,rooms_occupied,Prophet,2017-08-20,220.0,222.30178224424125
+City Hotel,rooms_occupied,Prophet,2017-08-21,222.0,232.05995865928674
+City Hotel,rooms_occupied,Prophet,2017-08-22,222.0,232.52719429116902
+City Hotel,rooms_occupied,Prophet,2017-08-23,223.0,234.65351978009386
+City Hotel,rooms_occupied,Prophet,2017-08-24,222.0,234.58708718687242
+City Hotel,rooms_occupied,Prophet,2017-08-25,221.0,240.18677668334735
+City Hotel,rooms_occupied,Prophet,2017-08-26,223.0,244.21030142156863
+City Hotel,rooms_occupied,Prophet,2017-08-27,193.0,220.44974205938598
+City Hotel,rooms_occupied,Prophet,2017-08-28,213.0,232.2686941288728
+City Hotel,rooms_occupied,Prophet,2017-08-29,212.0,234.9183385238749
+City Hotel,rooms_occupied,Prophet,2017-08-30,202.0,239.29846432471558
+City Hotel,rooms_occupied,Prophet,2017-08-31,223.0,241.48150918530948
+City Hotel,rooms_occupied,LightGBM,2017-06-03,214.0,209.83772651235458
+City Hotel,rooms_occupied,LightGBM,2017-06-04,199.0,184.14277091642478
+City Hotel,rooms_occupied,LightGBM,2017-06-05,216.0,210.98795611861715
+City Hotel,rooms_occupied,LightGBM,2017-06-06,219.0,208.60249415216438
+City Hotel,rooms_occupied,LightGBM,2017-06-07,219.0,206.6024636383053
+City Hotel,rooms_occupied,LightGBM,2017-06-08,217.0,207.3808610468984
+City Hotel,rooms_occupied,LightGBM,2017-06-09,217.0,213.15650997822686
+City Hotel,rooms_occupied,LightGBM,2017-06-10,212.0,215.9480861276785
+City Hotel,rooms_occupied,LightGBM,2017-06-11,188.0,194.71319245031341
+City Hotel,rooms_occupied,LightGBM,2017-06-12,200.0,207.48246956121807
+City Hotel,rooms_occupied,LightGBM,2017-06-13,203.0,206.03341990062435
+City Hotel,rooms_occupied,LightGBM,2017-06-14,216.0,207.8547075457988
+City Hotel,rooms_occupied,LightGBM,2017-06-15,217.0,214.94808266674403
+City Hotel,rooms_occupied,LightGBM,2017-06-16,214.0,215.88105122311063
+City Hotel,rooms_occupied,LightGBM,2017-06-17,212.0,215.4626797441357
+City Hotel,rooms_occupied,LightGBM,2017-06-18,192.0,198.86674014513468
+City Hotel,rooms_occupied,LightGBM,2017-06-19,204.0,206.44575059157424
+City Hotel,rooms_occupied,LightGBM,2017-06-20,218.0,210.85594598733306
+City Hotel,rooms_occupied,LightGBM,2017-06-21,222.0,207.9882269611143
+City Hotel,rooms_occupied,LightGBM,2017-06-22,212.0,208.61007865736536
+City Hotel,rooms_occupied,LightGBM,2017-06-23,205.0,214.11851429004489
+City Hotel,rooms_occupied,LightGBM,2017-06-24,205.0,215.20882059483426
+City Hotel,rooms_occupied,LightGBM,2017-06-25,211.0,193.85157376550038
+City Hotel,rooms_occupied,LightGBM,2017-06-26,224.0,207.73527213461398
+City Hotel,rooms_occupied,LightGBM,2017-06-27,198.0,210.3285503433665
+City Hotel,rooms_occupied,LightGBM,2017-06-28,214.0,215.95826821530616
+City Hotel,rooms_occupied,LightGBM,2017-06-29,213.0,210.51982151114436
+City Hotel,rooms_occupied,LightGBM,2017-06-30,212.0,211.58275552893133
+City Hotel,rooms_occupied,LightGBM,2017-07-01,216.0,211.88086798395796
+City Hotel,rooms_occupied,LightGBM,2017-07-02,201.0,194.7482680431837
+City Hotel,rooms_occupied,LightGBM,2017-07-03,208.0,206.6515655275823
+City Hotel,rooms_occupied,LightGBM,2017-07-04,220.0,208.1613611933058
+City Hotel,rooms_occupied,LightGBM,2017-07-05,224.0,208.484546406856
+City Hotel,rooms_occupied,LightGBM,2017-07-06,217.0,210.14637824709692
+City Hotel,rooms_occupied,LightGBM,2017-07-07,220.0,213.88366132282414
+City Hotel,rooms_occupied,LightGBM,2017-07-08,221.0,212.19812722484053
+City Hotel,rooms_occupied,LightGBM,2017-07-09,219.0,201.91675623693703
+City Hotel,rooms_occupied,LightGBM,2017-07-10,221.0,210.79235612634116
+City Hotel,rooms_occupied,LightGBM,2017-07-11,219.0,212.72176652608445
+City Hotel,rooms_occupied,LightGBM,2017-07-12,225.0,210.72396060746766
+City Hotel,rooms_occupied,LightGBM,2017-07-13,224.0,212.76769301579242
+City Hotel,rooms_occupied,LightGBM,2017-07-14,222.0,214.6268109669645
+City Hotel,rooms_occupied,LightGBM,2017-07-15,213.0,218.3096276353986
+City Hotel,rooms_occupied,LightGBM,2017-07-16,215.0,207.20586091339604
+City Hotel,rooms_occupied,LightGBM,2017-07-17,223.0,212.57545690417473
+City Hotel,rooms_occupied,LightGBM,2017-07-18,223.0,218.2363632173552
+City Hotel,rooms_occupied,LightGBM,2017-07-19,223.0,217.2306238002823
+City Hotel,rooms_occupied,LightGBM,2017-07-20,223.0,217.9135884940574
+City Hotel,rooms_occupied,LightGBM,2017-07-21,214.0,218.16937684684328
+City Hotel,rooms_occupied,LightGBM,2017-07-22,220.0,216.3146713178545
+City Hotel,rooms_occupied,LightGBM,2017-07-23,220.0,208.06946883466907
+City Hotel,rooms_occupied,LightGBM,2017-07-24,211.0,215.56111924163116
+City Hotel,rooms_occupied,LightGBM,2017-07-25,223.0,216.39401545531877
+City Hotel,rooms_occupied,LightGBM,2017-07-26,218.0,209.22148183954522
+City Hotel,rooms_occupied,LightGBM,2017-07-27,222.0,209.10369436693966
+City Hotel,rooms_occupied,LightGBM,2017-07-28,219.0,212.30707270217383
+City Hotel,rooms_occupied,LightGBM,2017-07-29,210.0,207.40537025365003
+City Hotel,rooms_occupied,LightGBM,2017-07-30,191.0,192.21694097709332
+City Hotel,rooms_occupied,LightGBM,2017-07-31,215.0,193.62218432676656
+City Hotel,rooms_occupied,LightGBM,2017-08-01,210.0,205.37088013371397
+City Hotel,rooms_occupied,LightGBM,2017-08-02,223.0,210.40764949308505
+City Hotel,rooms_occupied,LightGBM,2017-08-03,221.0,209.81411877821847
+City Hotel,rooms_occupied,LightGBM,2017-08-04,223.0,206.21390493834724
+City Hotel,rooms_occupied,LightGBM,2017-08-05,212.0,201.45485656105063
+City Hotel,rooms_occupied,LightGBM,2017-08-06,216.0,193.00150504486487
+City Hotel,rooms_occupied,LightGBM,2017-08-07,223.0,203.690091144414
+City Hotel,rooms_occupied,LightGBM,2017-08-08,225.0,199.71257664856319
+City Hotel,rooms_occupied,LightGBM,2017-08-09,222.0,202.14791373183593
+City Hotel,rooms_occupied,LightGBM,2017-08-10,222.0,202.41732757718054
+City Hotel,rooms_occupied,LightGBM,2017-08-11,222.0,201.8457643705262
+City Hotel,rooms_occupied,LightGBM,2017-08-12,225.0,214.77514338200334
+City Hotel,rooms_occupied,LightGBM,2017-08-13,208.0,192.87136374525173
+City Hotel,rooms_occupied,LightGBM,2017-08-14,223.0,188.25783874170645
+City Hotel,rooms_occupied,LightGBM,2017-08-15,218.0,194.26573545569573
+City Hotel,rooms_occupied,LightGBM,2017-08-16,220.0,192.76771253256473
+City Hotel,rooms_occupied,LightGBM,2017-08-17,221.0,196.57311768783563
+City Hotel,rooms_occupied,LightGBM,2017-08-18,222.0,197.58862143538593
+City Hotel,rooms_occupied,LightGBM,2017-08-19,217.0,202.53344995510804
+City Hotel,rooms_occupied,LightGBM,2017-08-20,220.0,178.03284335830534
+City Hotel,rooms_occupied,LightGBM,2017-08-21,222.0,189.5797676571921
+City Hotel,rooms_occupied,LightGBM,2017-08-22,222.0,191.7930388226533
+City Hotel,rooms_occupied,LightGBM,2017-08-23,223.0,190.9852371689819
+City Hotel,rooms_occupied,LightGBM,2017-08-24,222.0,197.09076584558625
+City Hotel,rooms_occupied,LightGBM,2017-08-25,221.0,197.5925801321993
+City Hotel,rooms_occupied,LightGBM,2017-08-26,223.0,195.2351327497466
+City Hotel,rooms_occupied,LightGBM,2017-08-27,193.0,173.65672084733265
+City Hotel,rooms_occupied,LightGBM,2017-08-28,213.0,184.6301382688346
+City Hotel,rooms_occupied,LightGBM,2017-08-29,212.0,194.2561877743255
+City Hotel,rooms_occupied,LightGBM,2017-08-30,202.0,200.20634523899565
+City Hotel,rooms_occupied,LightGBM,2017-08-31,223.0,198.87539117976297
+City Hotel,rooms_occupied,Ensemble,2017-06-03,214.0,213.88677769467995
+City Hotel,rooms_occupied,Ensemble,2017-06-04,199.0,173.93020898762416
+City Hotel,rooms_occupied,Ensemble,2017-06-05,216.0,218.49397805930857
+City Hotel,rooms_occupied,Ensemble,2017-06-06,219.0,217.30124707608218
+City Hotel,rooms_occupied,Ensemble,2017-06-07,219.0,197.38572379776227
+City Hotel,rooms_occupied,Ensemble,2017-06-08,217.0,190.86476207425133
+City Hotel,rooms_occupied,Ensemble,2017-06-09,217.0,217.1408218340332
+City Hotel,rooms_occupied,Ensemble,2017-06-10,212.0,220.97404306383925
+City Hotel,rooms_occupied,Ensemble,2017-06-11,188.0,188.78333419307114
+City Hotel,rooms_occupied,Ensemble,2017-06-12,200.0,176.56369467365715
+City Hotel,rooms_occupied,Ensemble,2017-06-13,203.0,184.3439826775849
+City Hotel,rooms_occupied,Ensemble,2017-06-14,216.0,204.39045537717746
+City Hotel,rooms_occupied,Ensemble,2017-06-15,217.0,220.474041333372
+City Hotel,rooms_occupied,Ensemble,2017-06-16,214.0,213.18758443508472
+City Hotel,rooms_occupied,Ensemble,2017-06-17,212.0,220.73133987206785
+City Hotel,rooms_occupied,Ensemble,2017-06-18,192.0,209.99593691748711
+City Hotel,rooms_occupied,Ensemble,2017-06-19,204.0,211.1276881300117
+City Hotel,rooms_occupied,Ensemble,2017-06-20,218.0,214.92743823430823
+City Hotel,rooms_occupied,Ensemble,2017-06-21,222.0,206.05186749125232
+City Hotel,rooms_occupied,Ensemble,2017-06-22,212.0,181.91145644098214
+City Hotel,rooms_occupied,Ensemble,2017-06-23,205.0,220.05925714502246
+City Hotel,rooms_occupied,Ensemble,2017-06-24,205.0,220.60441029741713
+City Hotel,rooms_occupied,Ensemble,2017-06-25,211.0,182.5054660271352
+City Hotel,rooms_occupied,Ensemble,2017-06-26,224.0,201.67298366088988
+City Hotel,rooms_occupied,Ensemble,2017-06-27,198.0,213.60063880804688
+City Hotel,rooms_occupied,Ensemble,2017-06-28,214.0,214.8208453375996
+City Hotel,rooms_occupied,Ensemble,2017-06-29,213.0,216.354028402631
+City Hotel,rooms_occupied,Ensemble,2017-06-30,212.0,217.41704621366353
+City Hotel,rooms_occupied,Ensemble,2017-07-01,216.0,205.34043399197895
+City Hotel,rooms_occupied,Ensemble,2017-07-02,201.0,199.96343883442609
+City Hotel,rooms_occupied,Ensemble,2017-07-03,208.0,213.35679880657187
+City Hotel,rooms_occupied,Ensemble,2017-07-04,220.0,217.08068059665288
+City Hotel,rooms_occupied,Ensemble,2017-07-05,224.0,217.242273203428
+City Hotel,rooms_occupied,Ensemble,2017-07-06,217.0,218.07318912354845
+City Hotel,rooms_occupied,Ensemble,2017-07-07,220.0,219.94183066141207
+City Hotel,rooms_occupied,Ensemble,2017-07-08,221.0,217.7247320616181
+City Hotel,rooms_occupied,Ensemble,2017-07-09,219.0,213.95837811846852
+City Hotel,rooms_occupied,Ensemble,2017-07-10,221.0,218.39617806317057
+City Hotel,rooms_occupied,Ensemble,2017-07-11,219.0,219.36088326304224
+City Hotel,rooms_occupied,Ensemble,2017-07-12,225.0,218.36198030373384
+City Hotel,rooms_occupied,Ensemble,2017-07-13,224.0,219.3838465078962
+City Hotel,rooms_occupied,Ensemble,2017-07-14,222.0,220.31340548348226
+City Hotel,rooms_occupied,Ensemble,2017-07-15,213.0,222.1548138176993
+City Hotel,rooms_occupied,Ensemble,2017-07-16,215.0,212.03929409306164
+City Hotel,rooms_occupied,Ensemble,2017-07-17,223.0,219.28772845208738
+City Hotel,rooms_occupied,Ensemble,2017-07-18,223.0,221.80695166215352
+City Hotel,rooms_occupied,Ensemble,2017-07-19,223.0,215.45702313008766
+City Hotel,rooms_occupied,Ensemble,2017-07-20,223.0,221.9567942470287
+City Hotel,rooms_occupied,Ensemble,2017-07-21,214.0,222.08468842342165
+City Hotel,rooms_occupied,Ensemble,2017-07-22,220.0,221.15733565892725
+City Hotel,rooms_occupied,Ensemble,2017-07-23,220.0,210.344894845142
+City Hotel,rooms_occupied,Ensemble,2017-07-24,211.0,220.78055962081558
+City Hotel,rooms_occupied,Ensemble,2017-07-25,223.0,221.19700772765938
+City Hotel,rooms_occupied,Ensemble,2017-07-26,218.0,217.6107409197726
+City Hotel,rooms_occupied,Ensemble,2017-07-27,222.0,217.24061723694575
+City Hotel,rooms_occupied,Ensemble,2017-07-28,219.0,211.93214597675535
+City Hotel,rooms_occupied,Ensemble,2017-07-29,210.0,216.70268512682503
+City Hotel,rooms_occupied,Ensemble,2017-07-30,191.0,208.26568973988356
+City Hotel,rooms_occupied,Ensemble,2017-07-31,215.0,198.86884617407844
+City Hotel,rooms_occupied,Ensemble,2017-08-01,210.0,215.68544006685698
+City Hotel,rooms_occupied,Ensemble,2017-08-02,223.0,218.20382474654252
+City Hotel,rooms_occupied,Ensemble,2017-08-03,221.0,217.90705938910924
+City Hotel,rooms_occupied,Ensemble,2017-08-04,223.0,216.10695246917362
+City Hotel,rooms_occupied,Ensemble,2017-08-05,212.0,213.72742828052532
+City Hotel,rooms_occupied,Ensemble,2017-08-06,216.0,209.50075252243244
+City Hotel,rooms_occupied,Ensemble,2017-08-07,223.0,214.845045572207
+City Hotel,rooms_occupied,Ensemble,2017-08-08,225.0,212.8562883242816
+City Hotel,rooms_occupied,Ensemble,2017-08-09,222.0,214.07395686591798
+City Hotel,rooms_occupied,Ensemble,2017-08-10,222.0,214.2086637885903
+City Hotel,rooms_occupied,Ensemble,2017-08-11,222.0,213.92288218526312
+City Hotel,rooms_occupied,Ensemble,2017-08-12,225.0,220.38757169100165
+City Hotel,rooms_occupied,Ensemble,2017-08-13,208.0,209.43568187262588
+City Hotel,rooms_occupied,Ensemble,2017-08-14,223.0,206.81768942432916
+City Hotel,rooms_occupied,Ensemble,2017-08-15,218.0,210.13286772784787
+City Hotel,rooms_occupied,Ensemble,2017-08-16,220.0,209.38385626628235
+City Hotel,rooms_occupied,Ensemble,2017-08-17,221.0,211.28655884391782
+City Hotel,rooms_occupied,Ensemble,2017-08-18,222.0,211.79431071769295
+City Hotel,rooms_occupied,Ensemble,2017-08-19,217.0,214.26672497755402
+City Hotel,rooms_occupied,Ensemble,2017-08-20,220.0,202.01642167915267
+City Hotel,rooms_occupied,Ensemble,2017-08-21,222.0,207.78988382859603
+City Hotel,rooms_occupied,Ensemble,2017-08-22,222.0,208.89651941132666
+City Hotel,rooms_occupied,Ensemble,2017-08-23,223.0,206.05518542941073
+City Hotel,rooms_occupied,Ensemble,2017-08-24,222.0,211.54538292279312
+City Hotel,rooms_occupied,Ensemble,2017-08-25,221.0,211.79629006609963
+City Hotel,rooms_occupied,Ensemble,2017-08-26,223.0,210.61756637487332
+City Hotel,rooms_occupied,Ensemble,2017-08-27,193.0,199.8283604236663
+City Hotel,rooms_occupied,Ensemble,2017-08-28,213.0,205.31506913441729
+City Hotel,rooms_occupied,Ensemble,2017-08-29,212.0,204.50135591924828
+City Hotel,rooms_occupied,Ensemble,2017-08-30,202.0,209.6026378601395
+City Hotel,rooms_occupied,Ensemble,2017-08-31,223.0,212.43769558988149
+City Hotel,revenue,Seasonal Naive,2017-06-03,28406.21,22889.83
+City Hotel,revenue,Seasonal Naive,2017-06-04,26179.19,15684.34
+City Hotel,revenue,Seasonal Naive,2017-06-05,28703.69,22756.38
+City Hotel,revenue,Seasonal Naive,2017-06-06,29797.15,23350.54
+City Hotel,revenue,Seasonal Naive,2017-06-07,29802.5,19597.86
+City Hotel,revenue,Seasonal Naive,2017-06-08,30718.16,18156.53
+City Hotel,revenue,Seasonal Naive,2017-06-09,30296.92,22927.56
+City Hotel,revenue,Seasonal Naive,2017-06-10,29218.14,24043.21
+City Hotel,revenue,Seasonal Naive,2017-06-11,25133.32,18657.48
+City Hotel,revenue,Seasonal Naive,2017-06-12,26610.32,15095.55
+City Hotel,revenue,Seasonal Naive,2017-06-13,26137.91,16383.74
+City Hotel,revenue,Seasonal Naive,2017-06-14,27339.41,20873.92
+City Hotel,revenue,Seasonal Naive,2017-06-15,28351.579999999998,24664.02
+City Hotel,revenue,Seasonal Naive,2017-06-16,26982.8,21438.66
+City Hotel,revenue,Seasonal Naive,2017-06-17,27840.27,23034.58
+City Hotel,revenue,Seasonal Naive,2017-06-18,23952.15,22689.0
+City Hotel,revenue,Seasonal Naive,2017-06-19,25990.71,22680.420000000002
+City Hotel,revenue,Seasonal Naive,2017-06-20,29287.02,22251.97
+City Hotel,revenue,Seasonal Naive,2017-06-21,30129.02,20196.99
+City Hotel,revenue,Seasonal Naive,2017-06-22,28140.49,14758.24
+City Hotel,revenue,Seasonal Naive,2017-06-23,26057.39,21186.05
+City Hotel,revenue,Seasonal Naive,2017-06-24,25791.74,21425.98
+City Hotel,revenue,Seasonal Naive,2017-06-25,25859.4,16218.81
+City Hotel,revenue,Seasonal Naive,2017-06-26,27289.73,19877.04
+City Hotel,revenue,Seasonal Naive,2017-06-27,23940.06,22806.75
+City Hotel,revenue,Seasonal Naive,2017-06-28,26074.43,22256.88
+City Hotel,revenue,Seasonal Naive,2017-06-29,26779.7,23592.28
+City Hotel,revenue,Seasonal Naive,2017-06-30,26829.67,23986.77
+City Hotel,revenue,Seasonal Naive,2017-07-01,26749.5,21082.18
+City Hotel,revenue,Seasonal Naive,2017-07-02,25291.97,22087.69
+City Hotel,revenue,Seasonal Naive,2017-07-03,26263.36,23655.38
+City Hotel,revenue,Seasonal Naive,2017-07-04,26846.92,24420.42
+City Hotel,revenue,Seasonal Naive,2017-07-05,27500.64,25503.24
+City Hotel,revenue,Seasonal Naive,2017-07-06,26453.37,24352.58
+City Hotel,revenue,Seasonal Naive,2017-07-07,26536.89,24953.96
+City Hotel,revenue,Seasonal Naive,2017-07-08,26324.27,24243.11
+City Hotel,revenue,Seasonal Naive,2017-07-09,26736.85,24079.54
+City Hotel,revenue,Seasonal Naive,2017-07-10,27541.89,25051.53
+City Hotel,revenue,Seasonal Naive,2017-07-11,27371.78,24886.49
+City Hotel,revenue,Seasonal Naive,2017-07-12,27581.98,25718.45
+City Hotel,revenue,Seasonal Naive,2017-07-13,27384.83,25264.38
+City Hotel,revenue,Seasonal Naive,2017-07-14,27231.82,25207.42
+City Hotel,revenue,Seasonal Naive,2017-07-15,25989.53,25200.57
+City Hotel,revenue,Seasonal Naive,2017-07-16,26693.37,23488.67
+City Hotel,revenue,Seasonal Naive,2017-07-17,27254.239999999998,24012.22
+City Hotel,revenue,Seasonal Naive,2017-07-18,27025.14,24011.76
+City Hotel,revenue,Seasonal Naive,2017-07-19,27066.829999999998,23176.14
+City Hotel,revenue,Seasonal Naive,2017-07-20,27505.55,25408.0
+City Hotel,revenue,Seasonal Naive,2017-07-21,26877.25,22951.25
+City Hotel,revenue,Seasonal Naive,2017-07-22,27773.04,23081.93
+City Hotel,revenue,Seasonal Naive,2017-07-23,28529.21,22446.63
+City Hotel,revenue,Seasonal Naive,2017-07-24,28269.45,23705.22
+City Hotel,revenue,Seasonal Naive,2017-07-25,30271.32,24655.02
+City Hotel,revenue,Seasonal Naive,2017-07-26,29053.39,24928.08
+City Hotel,revenue,Seasonal Naive,2017-07-27,28666.579999999998,23498.15
+City Hotel,revenue,Seasonal Naive,2017-07-28,28474.96,22333.75
+City Hotel,revenue,Seasonal Naive,2017-07-29,27430.82,23920.28
+City Hotel,revenue,Seasonal Naive,2017-07-30,25025.11,23085.42
+City Hotel,revenue,Seasonal Naive,2017-07-31,27439.71,22287.54
+City Hotel,revenue,Seasonal Naive,2017-08-01,27807.6,25630.49
+City Hotel,revenue,Seasonal Naive,2017-08-02,30834.51,25319.84
+City Hotel,revenue,Seasonal Naive,2017-08-03,29717.16,26440.66
+City Hotel,revenue,Seasonal Naive,2017-08-04,30198.06,25836.55
+City Hotel,revenue,Seasonal Naive,2017-08-05,28726.78,27134.57
+City Hotel,revenue,Seasonal Naive,2017-08-06,28999.41,25403.78
+City Hotel,revenue,Seasonal Naive,2017-08-07,31009.31,26252.75
+City Hotel,revenue,Seasonal Naive,2017-08-08,31120.66,26287.46
+City Hotel,revenue,Seasonal Naive,2017-08-09,30995.25,26979.260000000002
+City Hotel,revenue,Seasonal Naive,2017-08-10,31190.44,26299.28
+City Hotel,revenue,Seasonal Naive,2017-08-11,31774.7,25836.29
+City Hotel,revenue,Seasonal Naive,2017-08-12,32167.37,28321.7
+City Hotel,revenue,Seasonal Naive,2017-08-13,28831.02,28914.57
+City Hotel,revenue,Seasonal Naive,2017-08-14,31507.95,26958.56
+City Hotel,revenue,Seasonal Naive,2017-08-15,31345.68,28813.73
+City Hotel,revenue,Seasonal Naive,2017-08-16,30759.89,28410.91
+City Hotel,revenue,Seasonal Naive,2017-08-17,30259.26,26764.16
+City Hotel,revenue,Seasonal Naive,2017-08-18,30230.9,27822.11
+City Hotel,revenue,Seasonal Naive,2017-08-19,29193.57,26856.81
+City Hotel,revenue,Seasonal Naive,2017-08-20,28685.0,26023.21
+City Hotel,revenue,Seasonal Naive,2017-08-21,28493.78,26004.03
+City Hotel,revenue,Seasonal Naive,2017-08-22,28287.02,26319.02
+City Hotel,revenue,Seasonal Naive,2017-08-23,29063.73,24582.28
+City Hotel,revenue,Seasonal Naive,2017-08-24,29551.1,25252.76
+City Hotel,revenue,Seasonal Naive,2017-08-25,30051.85,25389.25
+City Hotel,revenue,Seasonal Naive,2017-08-26,29465.21,24440.99
+City Hotel,revenue,Seasonal Naive,2017-08-27,25165.48,24895.84
+City Hotel,revenue,Seasonal Naive,2017-08-28,26796.17,24344.73
+City Hotel,revenue,Seasonal Naive,2017-08-29,26675.68,22956.19
+City Hotel,revenue,Seasonal Naive,2017-08-30,24394.42,23512.61
+City Hotel,revenue,Seasonal Naive,2017-08-31,27278.39,25503.35
+City Hotel,revenue,Naive + Drift,2017-06-03,28406.21,29558.381443112798
+City Hotel,revenue,Naive + Drift,2017-06-04,26179.19,20253.69801363626
+City Hotel,revenue,Naive + Drift,2017-06-05,28703.69,29386.053120727553
+City Hotel,revenue,Naive + Drift,2017-06-06,29797.15,30153.311240086234
+City Hotel,revenue,Naive + Drift,2017-06-07,29802.5,25307.353586668076
+City Hotel,revenue,Naive + Drift,2017-06-08,30718.16,23446.117311632315
+City Hotel,revenue,Naive + Drift,2017-06-09,30296.92,29607.103418411374
+City Hotel,revenue,Naive + Drift,2017-06-10,29218.14,31047.778524212015
+City Hotel,revenue,Naive + Drift,2017-06-11,25133.32,24093.010328484226
+City Hotel,revenue,Naive + Drift,2017-06-12,26610.32,19493.374349813053
+City Hotel,revenue,Naive + Drift,2017-06-13,26137.91,21156.855965500174
+City Hotel,revenue,Naive + Drift,2017-06-14,27339.41,26955.171339106535
+City Hotel,revenue,Naive + Drift,2017-06-15,28351.579999999998,31849.45065474767
+City Hotel,revenue,Naive + Drift,2017-06-16,26982.8,27684.438456257845
+City Hotel,revenue,Naive + Drift,2017-06-17,27840.27,29745.301822770078
+City Hotel,revenue,Naive + Drift,2017-06-18,23952.15,29299.043136746153
+City Hotel,revenue,Naive + Drift,2017-06-19,25990.71,29287.963503879422
+City Hotel,revenue,Naive + Drift,2017-06-20,29287.02,28734.692093418897
+City Hotel,revenue,Naive + Drift,2017-06-21,30129.02,26081.02962856145
+City Hotel,revenue,Naive + Drift,2017-06-22,28140.49,19057.79498358026
+City Hotel,revenue,Naive + Drift,2017-06-23,26057.39,27358.234952940227
+City Hotel,revenue,Naive + Drift,2017-06-24,25791.74,27668.064360133118
+City Hotel,revenue,Naive + Drift,2017-06-25,25859.4,20943.87649595354
+City Hotel,revenue,Naive + Drift,2017-06-26,27289.73,25667.86779456251
+City Hotel,revenue,Naive + Drift,2017-06-27,23940.06,29451.09753885078
+City Hotel,revenue,Naive + Drift,2017-06-28,26074.43,28741.03253600347
+City Hotel,revenue,Naive + Drift,2017-06-29,26779.7,30465.47795910765
+City Hotel,revenue,Naive + Drift,2017-06-30,26829.67,30974.895717801955
+City Hotel,revenue,Naive + Drift,2017-07-01,26749.5,27224.10424596267
+City Hotel,revenue,Naive + Drift,2017-07-02,25291.97,28522.551989998527
+City Hotel,revenue,Naive + Drift,2017-07-03,26263.36,30546.961039980706
+City Hotel,revenue,Naive + Drift,2017-07-04,26846.92,31534.882057272618
+City Hotel,revenue,Naive + Drift,2017-07-05,27500.64,32933.16271703425
+City Hotel,revenue,Naive + Drift,2017-07-06,26453.37,31447.278060340326
+City Hotel,revenue,Naive + Drift,2017-07-07,26536.89,32223.859600363085
+City Hotel,revenue,Naive + Drift,2017-07-08,26324.27,31305.915891351848
+City Hotel,revenue,Naive + Drift,2017-07-09,26736.85,31094.692634007868
+City Hotel,revenue,Naive + Drift,2017-07-10,27541.89,32349.854912578357
+City Hotel,revenue,Naive + Drift,2017-07-11,27371.78,32136.73339645651
+City Hotel,revenue,Naive + Drift,2017-07-12,27581.98,33211.07038477893
+City Hotel,revenue,Naive + Drift,2017-07-13,27384.83,32624.71503561844
+City Hotel,revenue,Naive + Drift,2017-07-14,27231.82,32551.16073630736
+City Hotel,revenue,Naive + Drift,2017-07-15,25989.53,32542.315108669
+City Hotel,revenue,Naive + Drift,2017-07-16,26693.37,30331.6829985806
+City Hotel,revenue,Naive + Drift,2017-07-17,27254.239999999998,31007.760129976585
+City Hotel,revenue,Naive + Drift,2017-07-18,27025.14,31007.166117025685
+City Hotel,revenue,Naive + Drift,2017-07-19,27066.829999999998,29928.10285174613
+City Hotel,revenue,Naive + Drift,2017-07-20,27505.55,32810.17620954852
+City Hotel,revenue,Naive + Drift,2017-07-21,26877.25,29637.69508538257
+City Hotel,revenue,Naive + Drift,2017-07-22,27773.04,29806.446416737414
+City Hotel,revenue,Naive + Drift,2017-07-23,28529.21,28986.062878248504
+City Hotel,revenue,Naive + Drift,2017-07-24,28269.45,30611.3210518779
+City Hotel,revenue,Naive + Drift,2017-07-25,30271.32,31837.828662230117
+City Hotel,revenue,Naive + Drift,2017-07-26,29053.39,32190.439915212617
+City Hotel,revenue,Naive + Drift,2017-07-27,28666.579999999998,30343.924830699092
+City Hotel,revenue,Naive + Drift,2017-07-28,28474.96,28840.297265428373
+City Hotel,revenue,Naive + Drift,2017-07-29,27430.82,30889.035019747287
+City Hotel,revenue,Naive + Drift,2017-07-30,25025.11,29810.953167169217
+City Hotel,revenue,Naive + Drift,2017-07-31,27439.71,28780.624790513262
+City Hotel,revenue,Naive + Drift,2017-08-01,27807.6,33097.4847779074
+City Hotel,revenue,Naive + Drift,2017-08-02,30834.51,32696.332336176594
+City Hotel,revenue,Naive + Drift,2017-08-03,29717.16,34143.68363101232
+City Hotel,revenue,Naive + Drift,2017-08-04,30198.06,33363.576753259236
+City Hotel,revenue,Naive + Drift,2017-08-05,28726.78,35039.75216744052
+City Hotel,revenue,Naive + Drift,2017-08-06,28999.41,32804.72678639028
+City Hotel,revenue,Naive + Drift,2017-08-07,31009.31,33901.02934057087
+City Hotel,revenue,Naive + Drift,2017-08-08,31120.66,33945.85149171356
+City Hotel,revenue,Naive + Drift,2017-08-09,30995.25,34839.195316562655
+City Hotel,revenue,Naive + Drift,2017-08-10,31190.44,33961.11504188661
+City Hotel,revenue,Naive + Drift,2017-08-11,31774.7,33363.241006808734
+City Hotel,revenue,Naive + Drift,2017-08-12,32167.37,36572.731720480566
+City Hotel,revenue,Naive + Drift,2017-08-13,28831.02,37338.32402091173
+City Hotel,revenue,Naive + Drift,2017-08-14,31507.95,34812.464733772285
+City Hotel,revenue,Naive + Drift,2017-08-15,31345.68,37208.10605141508
+City Hotel,revenue,Naive + Drift,2017-08-16,30759.89,36687.93149297954
+City Hotel,revenue,Naive + Drift,2017-08-17,30259.26,34561.429695393184
+City Hotel,revenue,Naive + Drift,2017-08-18,30230.9,35927.59491583131
+City Hotel,revenue,Naive + Drift,2017-08-19,29193.57,34681.07165169886
+City Hotel,revenue,Naive + Drift,2017-08-20,28685.0,33604.61687807324
+City Hotel,revenue,Naive + Drift,2017-08-21,28493.78,33579.84912068584
+City Hotel,revenue,Naive + Drift,2017-08-22,28287.02,33986.60594547511
+City Hotel,revenue,Naive + Drift,2017-08-23,29063.73,31743.897136038264
+City Hotel,revenue,Naive + Drift,2017-08-24,29551.1,32609.70975194578
+City Hotel,revenue,Naive + Drift,2017-08-25,30051.85,32785.96372513695
+City Hotel,revenue,Naive + Drift,2017-08-26,29465.21,31561.444766837736
+City Hotel,revenue,Naive + Drift,2017-08-27,25165.48,32148.807355349745
+City Hotel,revenue,Naive + Drift,2017-08-28,26796.17,31437.141100200017
+City Hotel,revenue,Naive + Drift,2017-08-29,26675.68,29644.074267942204
+City Hotel,revenue,Naive + Drift,2017-08-30,24394.42,30362.59749867729
+City Hotel,revenue,Naive + Drift,2017-08-31,27278.39,32933.304763609456
+City Hotel,revenue,Prophet,2017-06-03,28406.21,28159.005088919923
+City Hotel,revenue,Prophet,2017-06-04,26179.19,24683.78127534395
+City Hotel,revenue,Prophet,2017-06-05,28703.69,25533.788332603184
+City Hotel,revenue,Prophet,2017-06-06,29797.15,25350.62488971901
+City Hotel,revenue,Prophet,2017-06-07,29802.5,25237.66583914454
+City Hotel,revenue,Prophet,2017-06-08,30718.16,25114.876092033675
+City Hotel,revenue,Prophet,2017-06-09,30296.92,25590.324256577078
+City Hotel,revenue,Prophet,2017-06-10,29218.14,30353.786522652266
+City Hotel,revenue,Prophet,2017-06-11,25133.32,22629.283338899553
+City Hotel,revenue,Prophet,2017-06-12,26610.32,23788.366140134494
+City Hotel,revenue,Prophet,2017-06-13,26137.91,23954.893128980766
+City Hotel,revenue,Prophet,2017-06-14,27339.41,24230.049806844625
+City Hotel,revenue,Prophet,2017-06-15,28351.579999999998,27209.53191291915
+City Hotel,revenue,Prophet,2017-06-16,26982.8,25442.72580814923
+City Hotel,revenue,Prophet,2017-06-17,27840.27,26169.912673002425
+City Hotel,revenue,Prophet,2017-06-18,23952.15,23373.102472470455
+City Hotel,revenue,Prophet,2017-06-19,25990.71,24981.29718288866
+City Hotel,revenue,Prophet,2017-06-20,29287.02,25573.79859896766
+City Hotel,revenue,Prophet,2017-06-21,30129.02,26246.758449480538
+City Hotel,revenue,Prophet,2017-06-22,28140.49,26902.196849093594
+City Hotel,revenue,Prophet,2017-06-23,26057.39,28136.141189845224
+City Hotel,revenue,Prophet,2017-06-24,25791.74,29125.77316383482
+City Hotel,revenue,Prophet,2017-06-25,25859.4,26516.960617396933
+City Hotel,revenue,Prophet,2017-06-26,27289.73,28268.238525857316
+City Hotel,revenue,Prophet,2017-06-27,23940.06,28932.69908710148
+City Hotel,revenue,Prophet,2017-06-28,26074.43,29609.92873574507
+City Hotel,revenue,Prophet,2017-06-29,26779.7,30201.96645679929
+City Hotel,revenue,Prophet,2017-06-30,26829.67,31309.537879125008
+City Hotel,revenue,Prophet,2017-07-01,26749.5,32110.110208931652
+City Hotel,revenue,Prophet,2017-07-02,25291.97,29240.596099267666
+City Hotel,revenue,Prophet,2017-07-03,26263.36,30700.370059965466
+City Hotel,revenue,Prophet,2017-07-04,26846.92,31027.314346862924
+City Hotel,revenue,Prophet,2017-07-05,27500.64,31334.84591741357
+City Hotel,revenue,Prophet,2017-07-06,26453.37,31534.531848082006
+City Hotel,revenue,Prophet,2017-07-07,26536.89,32240.15801904846
+City Hotel,revenue,Prophet,2017-07-08,26324.27,32636.460880928644
+City Hotel,revenue,Prophet,2017-07-09,26736.85,29356.808404951687
+City Hotel,revenue,Prophet,2017-07-10,27541.89,30445.098779010532
+City Hotel,revenue,Prophet,2017-07-11,27371.78,30425.855237605756
+City Hotel,revenue,Prophet,2017-07-12,27581.98,30426.285639108974
+City Hotel,revenue,Prophet,2017-07-13,27384.83,30365.54907610974
+City Hotel,revenue,Prophet,2017-07-14,27231.82,30866.7050956537
+City Hotel,revenue,Prophet,2017-07-15,25989.53,31116.219096478108
+City Hotel,revenue,Prophet,2017-07-16,26693.37,27736.765580577765
+City Hotel,revenue,Prophet,2017-07-17,27254.239999999998,28808.19898319915
+City Hotel,revenue,Prophet,2017-07-18,27025.14,28831.92685715662
+City Hotel,revenue,Prophet,2017-07-19,27066.829999999998,28938.264859907926
+City Hotel,revenue,Prophet,2017-07-20,27505.55,29042.64356978107
+City Hotel,revenue,Prophet,2017-07-21,26877.25,29765.74556688553
+City Hotel,revenue,Prophet,2017-07-22,27773.04,30284.101644150123
+City Hotel,revenue,Prophet,2017-07-23,28529.21,27198.33464146037
+City Hotel,revenue,Prophet,2017-07-24,28269.45,28613.512968562503
+City Hotel,revenue,Prophet,2017-07-25,30271.32,28998.096347818595
+City Hotel,revenue,Prophet,2017-07-26,29053.39,29476.855860356838
+City Hotel,revenue,Prophet,2017-07-27,28666.579999999998,29954.25852577416
+City Hotel,revenue,Prophet,2017-07-28,28474.96,31042.99105210244
+City Hotel,revenue,Prophet,2017-07-29,27430.82,31905.801329435013
+City Hotel,revenue,Prophet,2017-07-30,25025.11,29119.288614252342
+City Hotel,revenue,Prophet,2017-07-31,27439.71,30813.69380339102
+City Hotel,revenue,Prophet,2017-08-01,27807.6,31426.418517240083
+City Hotel,revenue,Prophet,2017-08-02,30834.51,32080.457631942994
+City Hotel,revenue,Prophet,2017-08-03,29717.16,32674.857108650045
+City Hotel,revenue,Prophet,2017-08-04,30198.06,33821.47082686599
+City Hotel,revenue,Prophet,2017-08-05,28726.78,34677.848949060666
+City Hotel,revenue,Prophet,2017-08-06,28999.41,31806.33672118019
+City Hotel,revenue,Prophet,2017-08-07,31009.31,33373.03104959858
+City Hotel,revenue,Prophet,2017-08-08,31120.66,33795.57728966367
+City Hotel,revenue,Prophet,2017-08-09,30995.25,34206.80167603865
+City Hotel,revenue,Prophet,2017-08-10,31190.44,34511.921570747385
+City Hotel,revenue,Prophet,2017-08-11,31774.7,35333.21524564046
+City Hotel,revenue,Prophet,2017-08-12,32167.37,35833.6465976499
+City Hotel,revenue,Prophet,2017-08-13,28831.02,32570.980302379445
+City Hotel,revenue,Prophet,2017-08-14,31507.95,33755.638813638645
+City Hotel,revenue,Prophet,2017-08-15,31345.68,37227.70892159114
+City Hotel,revenue,Prophet,2017-08-16,30759.89,33829.76122940406
+City Hotel,revenue,Prophet,2017-08-17,30259.26,33782.30819294573
+City Hotel,revenue,Prophet,2017-08-18,30230.9,34284.64803199394
+City Hotel,revenue,Prophet,2017-08-19,29193.57,34505.001812002854
+City Hotel,revenue,Prophet,2017-08-20,28685.0,30994.489089924653
+City Hotel,revenue,Prophet,2017-08-21,28493.78,32003.946524846288
+City Hotel,revenue,Prophet,2017-08-22,28287.02,31919.928049547918
+City Hotel,revenue,Prophet,2017-08-23,29063.73,31898.513186604137
+City Hotel,revenue,Prophet,2017-08-24,29551.1,31855.93230604407
+City Hotel,revenue,Prophet,2017-08-25,30051.85,32429.10875649801
+City Hotel,revenue,Prophet,2017-08-26,29465.21,32780.93737902389
+City Hotel,revenue,Prophet,2017-08-27,25165.48,29444.742706650333
+City Hotel,revenue,Prophet,2017-08-28,26796.17,30700.36737222726
+City Hotel,revenue,Prophet,2017-08-29,26675.68,30904.644071419694
+City Hotel,revenue,Prophet,2017-08-30,24394.42,31210.682788045197
+City Hotel,revenue,Prophet,2017-08-31,27278.39,31525.604386586332
+City Hotel,revenue,LightGBM,2017-06-03,28406.21,28077.28303979977
+City Hotel,revenue,LightGBM,2017-06-04,26179.19,24544.476427449143
+City Hotel,revenue,LightGBM,2017-06-05,28703.69,25808.62004599439
+City Hotel,revenue,LightGBM,2017-06-06,29797.15,25881.227675606075
+City Hotel,revenue,LightGBM,2017-06-07,29802.5,25590.5077455165
+City Hotel,revenue,LightGBM,2017-06-08,30718.16,25358.5688903282
+City Hotel,revenue,LightGBM,2017-06-09,30296.92,27068.244687264025
+City Hotel,revenue,LightGBM,2017-06-10,29218.14,27219.765542717767
+City Hotel,revenue,LightGBM,2017-06-11,25133.32,24061.50734896065
+City Hotel,revenue,LightGBM,2017-06-12,26610.32,24398.44579506219
+City Hotel,revenue,LightGBM,2017-06-13,26137.91,24523.514538068397
+City Hotel,revenue,LightGBM,2017-06-14,27339.41,25475.348278836304
+City Hotel,revenue,LightGBM,2017-06-15,28351.579999999998,26651.56235528722
+City Hotel,revenue,LightGBM,2017-06-16,26982.8,27389.3419023863
+City Hotel,revenue,LightGBM,2017-06-17,27840.27,28098.000468662467
+City Hotel,revenue,LightGBM,2017-06-18,23952.15,26101.200164361802
+City Hotel,revenue,LightGBM,2017-06-19,25990.71,25936.651243901688
+City Hotel,revenue,LightGBM,2017-06-20,29287.02,26073.049283614913
+City Hotel,revenue,LightGBM,2017-06-21,30129.02,25465.874569211366
+City Hotel,revenue,LightGBM,2017-06-22,28140.49,24895.552431390945
+City Hotel,revenue,LightGBM,2017-06-23,26057.39,26386.208035273332
+City Hotel,revenue,LightGBM,2017-06-24,25791.74,26163.209366675957
+City Hotel,revenue,LightGBM,2017-06-25,25859.4,23420.474938263866
+City Hotel,revenue,LightGBM,2017-06-26,27289.73,25391.688643567235
+City Hotel,revenue,LightGBM,2017-06-27,23940.06,25801.312414295066
+City Hotel,revenue,LightGBM,2017-06-28,26074.43,25855.981214838375
+City Hotel,revenue,LightGBM,2017-06-29,26779.7,26430.519081812665
+City Hotel,revenue,LightGBM,2017-06-30,26829.67,27058.422648618038
+City Hotel,revenue,LightGBM,2017-07-01,26749.5,26520.096216260285
+City Hotel,revenue,LightGBM,2017-07-02,25291.97,25309.51959848835
+City Hotel,revenue,LightGBM,2017-07-03,26263.36,26466.87253288945
+City Hotel,revenue,LightGBM,2017-07-04,26846.92,26682.421960190502
+City Hotel,revenue,LightGBM,2017-07-05,27500.64,26888.37647326356
+City Hotel,revenue,LightGBM,2017-07-06,26453.37,27472.84325742827
+City Hotel,revenue,LightGBM,2017-07-07,26536.89,27975.782597528883
+City Hotel,revenue,LightGBM,2017-07-08,26324.27,28024.23711296556
+City Hotel,revenue,LightGBM,2017-07-09,26736.85,27000.618788698484
+City Hotel,revenue,LightGBM,2017-07-10,27541.89,28401.636149161433
+City Hotel,revenue,LightGBM,2017-07-11,27371.78,28391.50109970502
+City Hotel,revenue,LightGBM,2017-07-12,27581.98,27416.3208795916
+City Hotel,revenue,LightGBM,2017-07-13,27384.83,27901.22381065223
+City Hotel,revenue,LightGBM,2017-07-14,27231.82,28620.148760528577
+City Hotel,revenue,LightGBM,2017-07-15,25989.53,28900.73228039441
+City Hotel,revenue,LightGBM,2017-07-16,26693.37,27203.097765200553
+City Hotel,revenue,LightGBM,2017-07-17,27254.239999999998,28619.70920565672
+City Hotel,revenue,LightGBM,2017-07-18,27025.14,29185.814701419888
+City Hotel,revenue,LightGBM,2017-07-19,27066.829999999998,28867.34102176781
+City Hotel,revenue,LightGBM,2017-07-20,27505.55,28444.327398679176
+City Hotel,revenue,LightGBM,2017-07-21,26877.25,28155.201401721086
+City Hotel,revenue,LightGBM,2017-07-22,27773.04,26962.718555916465
+City Hotel,revenue,LightGBM,2017-07-23,28529.21,24562.67521443967
+City Hotel,revenue,LightGBM,2017-07-24,28269.45,25308.240215730588
+City Hotel,revenue,LightGBM,2017-07-25,30271.32,25866.40450493738
+City Hotel,revenue,LightGBM,2017-07-26,29053.39,26001.11191268199
+City Hotel,revenue,LightGBM,2017-07-27,28666.579999999998,25741.056465911395
+City Hotel,revenue,LightGBM,2017-07-28,28474.96,26037.62768296091
+City Hotel,revenue,LightGBM,2017-07-29,27430.82,26088.777513042813
+City Hotel,revenue,LightGBM,2017-07-30,25025.11,24228.04253717101
+City Hotel,revenue,LightGBM,2017-07-31,27439.71,25231.60539707454
+City Hotel,revenue,LightGBM,2017-08-01,27807.6,25204.4235546766
+City Hotel,revenue,LightGBM,2017-08-02,30834.51,25486.6727885363
+City Hotel,revenue,LightGBM,2017-08-03,29717.16,25549.98606117571
+City Hotel,revenue,LightGBM,2017-08-04,30198.06,25100.395754416095
+City Hotel,revenue,LightGBM,2017-08-05,28726.78,24686.160512143633
+City Hotel,revenue,LightGBM,2017-08-06,28999.41,23347.239841963918
+City Hotel,revenue,LightGBM,2017-08-07,31009.31,24073.88449489541
+City Hotel,revenue,LightGBM,2017-08-08,31120.66,24253.01190900638
+City Hotel,revenue,LightGBM,2017-08-09,30995.25,24698.9891315908
+City Hotel,revenue,LightGBM,2017-08-10,31190.44,24723.188289372334
+City Hotel,revenue,LightGBM,2017-08-11,31774.7,25563.866290337854
+City Hotel,revenue,LightGBM,2017-08-12,32167.37,26196.317561675154
+City Hotel,revenue,LightGBM,2017-08-13,28831.02,23679.71367965342
+City Hotel,revenue,LightGBM,2017-08-14,31507.95,24528.620419566618
+City Hotel,revenue,LightGBM,2017-08-15,31345.68,24698.15943943196
+City Hotel,revenue,LightGBM,2017-08-16,30759.89,24613.38599130127
+City Hotel,revenue,LightGBM,2017-08-17,30259.26,24668.162483407283
+City Hotel,revenue,LightGBM,2017-08-18,30230.9,25235.08119115653
+City Hotel,revenue,LightGBM,2017-08-19,29193.57,25412.198362628882
+City Hotel,revenue,LightGBM,2017-08-20,28685.0,22394.707853393116
+City Hotel,revenue,LightGBM,2017-08-21,28493.78,23445.708050292422
+City Hotel,revenue,LightGBM,2017-08-22,28287.02,23573.828232069784
+City Hotel,revenue,LightGBM,2017-08-23,29063.73,23587.663998388925
+City Hotel,revenue,LightGBM,2017-08-24,29551.1,23661.560577469372
+City Hotel,revenue,LightGBM,2017-08-25,30051.85,24435.930045512672
+City Hotel,revenue,LightGBM,2017-08-26,29465.21,24658.85901400804
+City Hotel,revenue,LightGBM,2017-08-27,25165.48,22315.202056872226
+City Hotel,revenue,LightGBM,2017-08-28,26796.17,22753.698744768924
+City Hotel,revenue,LightGBM,2017-08-29,26675.68,22750.1189215801
+City Hotel,revenue,LightGBM,2017-08-30,24394.42,22675.225299789952
+City Hotel,revenue,LightGBM,2017-08-31,27278.39,22966.156090542176
+City Hotel,revenue,Ensemble,2017-06-03,28406.21,28817.832241456286
+City Hotel,revenue,Ensemble,2017-06-04,26179.19,22399.0872205427
+City Hotel,revenue,Ensemble,2017-06-05,28703.69,27597.33658336097
+City Hotel,revenue,Ensemble,2017-06-06,29797.15,28017.269457846152
+City Hotel,revenue,Ensemble,2017-06-07,29802.5,25448.93066609229
+City Hotel,revenue,Ensemble,2017-06-08,30718.16,24402.34310098026
+City Hotel,revenue,Ensemble,2017-06-09,30296.92,28337.674052837698
+City Hotel,revenue,Ensemble,2017-06-10,29218.14,29133.77203346489
+City Hotel,revenue,Ensemble,2017-06-11,25133.32,24077.25883872244
+City Hotel,revenue,Ensemble,2017-06-12,26610.32,21945.910072437622
+City Hotel,revenue,Ensemble,2017-06-13,26137.91,22840.185251784285
+City Hotel,revenue,Ensemble,2017-06-14,27339.41,26215.25980897142
+City Hotel,revenue,Ensemble,2017-06-15,28351.579999999998,29250.506505017445
+City Hotel,revenue,Ensemble,2017-06-16,26982.8,27536.890179322072
+City Hotel,revenue,Ensemble,2017-06-17,27840.27,28921.65114571627
+City Hotel,revenue,Ensemble,2017-06-18,23952.15,27700.121650553978
+City Hotel,revenue,Ensemble,2017-06-19,25990.71,27612.307373890555
+City Hotel,revenue,Ensemble,2017-06-20,29287.02,27403.870688516905
+City Hotel,revenue,Ensemble,2017-06-21,30129.02,25773.45209888641
+City Hotel,revenue,Ensemble,2017-06-22,28140.49,21976.673707485603
+City Hotel,revenue,Ensemble,2017-06-23,26057.39,26872.22149410678
+City Hotel,revenue,Ensemble,2017-06-24,25791.74,26915.636863404536
+City Hotel,revenue,Ensemble,2017-06-25,25859.4,22182.1757171087
+City Hotel,revenue,Ensemble,2017-06-26,27289.73,25529.778219064872
+City Hotel,revenue,Ensemble,2017-06-27,23940.06,27626.204976572924
+City Hotel,revenue,Ensemble,2017-06-28,26074.43,27298.50687542092
+City Hotel,revenue,Ensemble,2017-06-29,26779.7,28447.998520460158
+City Hotel,revenue,Ensemble,2017-06-30,26829.67,29016.659183209995
+City Hotel,revenue,Ensemble,2017-07-01,26749.5,26872.10023111148
+City Hotel,revenue,Ensemble,2017-07-02,25291.97,26916.03579424344
+City Hotel,revenue,Ensemble,2017-07-03,26263.36,28506.91678643508
+City Hotel,revenue,Ensemble,2017-07-04,26846.92,29108.65200873156
+City Hotel,revenue,Ensemble,2017-07-05,27500.64,29910.769595148904
+City Hotel,revenue,Ensemble,2017-07-06,26453.37,29460.0606588843
+City Hotel,revenue,Ensemble,2017-07-07,26536.89,30099.821098945984
+City Hotel,revenue,Ensemble,2017-07-08,26324.27,29665.076502158703
+City Hotel,revenue,Ensemble,2017-07-09,26736.85,29047.655711353174
+City Hotel,revenue,Ensemble,2017-07-10,27541.89,30375.745530869895
+City Hotel,revenue,Ensemble,2017-07-11,27371.78,30264.117248080765
+City Hotel,revenue,Ensemble,2017-07-12,27581.98,30313.695632185263
+City Hotel,revenue,Ensemble,2017-07-13,27384.83,30262.969423135335
+City Hotel,revenue,Ensemble,2017-07-14,27231.82,30585.65474841797
+City Hotel,revenue,Ensemble,2017-07-15,25989.53,30721.52369453171
+City Hotel,revenue,Ensemble,2017-07-16,26693.37,28767.390381890575
+City Hotel,revenue,Ensemble,2017-07-17,27254.239999999998,29813.73466781665
+City Hotel,revenue,Ensemble,2017-07-18,27025.14,30096.490409222788
+City Hotel,revenue,Ensemble,2017-07-19,27066.829999999998,29397.72193675697
+City Hotel,revenue,Ensemble,2017-07-20,27505.55,30627.251804113846
+City Hotel,revenue,Ensemble,2017-07-21,26877.25,28896.44824355183
+City Hotel,revenue,Ensemble,2017-07-22,27773.04,28384.582486326937
+City Hotel,revenue,Ensemble,2017-07-23,28529.21,26774.369046344087
+City Hotel,revenue,Ensemble,2017-07-24,28269.45,27959.780633804243
+City Hotel,revenue,Ensemble,2017-07-25,30271.32,28852.11658358375
+City Hotel,revenue,Ensemble,2017-07-26,29053.39,29095.775913947306
+City Hotel,revenue,Ensemble,2017-07-27,28666.579999999998,28042.490648305244
+City Hotel,revenue,Ensemble,2017-07-28,28474.96,27438.96247419464
+City Hotel,revenue,Ensemble,2017-07-29,27430.82,28488.90626639505
+City Hotel,revenue,Ensemble,2017-07-30,25025.11,27019.497852170112
+City Hotel,revenue,Ensemble,2017-07-31,27439.71,27006.115093793902
+City Hotel,revenue,Ensemble,2017-08-01,27807.6,29150.954166292
+City Hotel,revenue,Ensemble,2017-08-02,30834.51,29091.502562356447
+City Hotel,revenue,Ensemble,2017-08-03,29717.16,29846.834846094014
+City Hotel,revenue,Ensemble,2017-08-04,30198.06,29231.986253837666
+City Hotel,revenue,Ensemble,2017-08-05,28726.78,29862.95633979208
+City Hotel,revenue,Ensemble,2017-08-06,28999.41,28075.9833141771
+City Hotel,revenue,Ensemble,2017-08-07,31009.31,28987.456917733143
+City Hotel,revenue,Ensemble,2017-08-08,31120.66,29099.43170035997
+City Hotel,revenue,Ensemble,2017-08-09,30995.25,29769.092224076725
+City Hotel,revenue,Ensemble,2017-08-10,31190.44,29342.15166562947
+City Hotel,revenue,Ensemble,2017-08-11,31774.7,29463.553648573296
+City Hotel,revenue,Ensemble,2017-08-12,32167.37,31384.52464107786
+City Hotel,revenue,Ensemble,2017-08-13,28831.02,30509.018850282577
+City Hotel,revenue,Ensemble,2017-08-14,31507.95,29670.542576669453
+City Hotel,revenue,Ensemble,2017-08-15,31345.68,30953.13274542352
+City Hotel,revenue,Ensemble,2017-08-16,30759.89,30650.658742140404
+City Hotel,revenue,Ensemble,2017-08-17,30259.26,29614.79608940023
+City Hotel,revenue,Ensemble,2017-08-18,30230.9,30581.33805349392
+City Hotel,revenue,Ensemble,2017-08-19,29193.57,30046.635007163874
+City Hotel,revenue,Ensemble,2017-08-20,28685.0,27999.66236573318
+City Hotel,revenue,Ensemble,2017-08-21,28493.78,28512.77858548913
+City Hotel,revenue,Ensemble,2017-08-22,28287.02,28780.217088772446
+City Hotel,revenue,Ensemble,2017-08-23,29063.73,27665.780567213595
+City Hotel,revenue,Ensemble,2017-08-24,29551.1,28135.635164707575
+City Hotel,revenue,Ensemble,2017-08-25,30051.85,28610.94688532481
+City Hotel,revenue,Ensemble,2017-08-26,29465.21,28110.151890422887
+City Hotel,revenue,Ensemble,2017-08-27,25165.48,27232.004706110987
+City Hotel,revenue,Ensemble,2017-08-28,26796.17,27095.41992248447
+City Hotel,revenue,Ensemble,2017-08-29,26675.68,26197.09659476115
+City Hotel,revenue,Ensemble,2017-08-30,24394.42,26518.91139923362
+City Hotel,revenue,Ensemble,2017-08-31,27278.39,27949.730427075818
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-03,173.0,181.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-04,169.0,172.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-05,163.0,181.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-06,175.0,183.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-07,166.0,182.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-08,165.0,182.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-09,164.0,182.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-10,178.0,181.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-11,175.0,169.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-12,172.0,182.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-13,175.0,183.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-14,176.0,183.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-15,180.0,176.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-16,179.0,182.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-17,183.0,177.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-18,169.0,173.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-19,177.0,175.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-20,177.0,179.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-21,179.0,179.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-22,180.0,177.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-23,179.0,178.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-24,182.0,182.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-25,172.0,183.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-26,182.0,181.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-27,181.0,181.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-28,174.0,178.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-29,180.0,181.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-06-30,175.0,180.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-01,176.0,183.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-02,170.0,164.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-03,172.0,180.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-04,182.0,182.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-05,184.0,181.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-06,183.0,179.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-07,183.0,179.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-08,184.0,183.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-09,181.0,179.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-10,182.0,182.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-11,184.0,184.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-12,182.0,182.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-13,184.0,178.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-14,179.0,182.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-15,177.0,182.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-16,165.0,175.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-17,178.0,180.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-18,181.0,175.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-19,178.0,179.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-20,176.0,181.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-21,178.0,183.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-22,177.0,184.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-23,172.0,176.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-24,185.0,177.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-25,183.0,180.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-26,178.0,180.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-27,178.0,177.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-28,182.0,181.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-29,177.0,175.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-30,177.0,170.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-07-31,166.0,180.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-01,184.0,183.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-02,185.0,182.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-03,178.0,183.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-04,183.0,183.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-05,181.0,180.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-06,178.0,178.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-07,184.0,183.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-08,184.0,183.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-09,183.0,183.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-10,178.0,179.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-11,183.0,182.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-12,184.0,183.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-13,177.0,183.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-14,184.0,179.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-15,179.0,181.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-16,184.0,183.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-17,182.0,183.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-18,184.0,182.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-19,184.0,183.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-20,180.0,180.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-21,184.0,180.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-22,184.0,182.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-23,183.0,181.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-24,182.0,183.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-25,182.0,181.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-26,180.0,183.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-27,179.0,178.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-28,174.0,179.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-29,173.0,178.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-30,174.0,171.0
+Resort Hotel,rooms_occupied,Seasonal Naive,2017-08-31,170.0,183.0
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-03,173.0,184.79828693790148
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-04,169.0,175.60942184154175
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-05,163.0,184.79828693790148
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-06,175.0,186.84025695931476
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-07,166.0,185.81927194860813
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-08,165.0,185.81927194860813
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-09,164.0,185.81927194860813
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-10,178.0,184.79828693790148
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-11,175.0,172.54646680942184
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-12,172.0,185.81927194860813
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-13,175.0,186.84025695931476
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-14,176.0,186.84025695931476
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-15,180.0,179.6933618843683
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-16,179.0,185.81927194860813
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-17,183.0,180.71434689507493
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-18,169.0,176.63040685224837
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-19,177.0,178.67237687366165
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-20,177.0,182.7563169164882
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-21,179.0,182.7563169164882
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-22,180.0,180.71434689507493
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-23,179.0,181.73533190578158
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-24,182.0,185.81927194860813
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-25,172.0,186.84025695931476
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-26,182.0,184.79828693790148
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-27,181.0,184.79828693790148
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-28,174.0,181.73533190578158
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-29,180.0,184.79828693790148
+Resort Hotel,rooms_occupied,Naive + Drift,2017-06-30,175.0,183.77730192719486
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-01,176.0,186.84025695931476
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-02,170.0,167.44154175588864
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-03,172.0,183.77730192719486
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-04,182.0,185.81927194860813
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-05,184.0,184.79828693790148
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-06,183.0,182.7563169164882
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-07,183.0,182.7563169164882
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-08,184.0,186.84025695931476
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-09,181.0,182.7563169164882
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-10,182.0,185.81927194860813
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-11,184.0,187.0
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-12,182.0,185.81927194860813
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-13,184.0,181.73533190578158
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-14,179.0,185.81927194860813
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-15,177.0,185.81927194860813
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-16,165.0,178.67237687366165
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-17,178.0,183.77730192719486
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-18,181.0,178.67237687366165
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-19,178.0,182.7563169164882
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-20,176.0,184.79828693790148
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-21,178.0,186.84025695931476
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-22,177.0,187.0
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-23,172.0,179.6933618843683
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-24,185.0,180.71434689507493
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-25,183.0,183.77730192719486
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-26,178.0,183.77730192719486
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-27,178.0,180.71434689507493
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-28,182.0,184.79828693790148
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-29,177.0,178.67237687366165
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-30,177.0,173.56745182012847
+Resort Hotel,rooms_occupied,Naive + Drift,2017-07-31,166.0,183.77730192719486
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-01,184.0,186.84025695931476
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-02,185.0,185.81927194860813
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-03,178.0,186.84025695931476
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-04,183.0,186.84025695931476
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-05,181.0,183.77730192719486
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-06,178.0,181.73533190578158
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-07,184.0,186.84025695931476
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-08,184.0,186.84025695931476
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-09,183.0,186.84025695931476
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-10,178.0,182.7563169164882
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-11,183.0,185.81927194860813
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-12,184.0,186.84025695931476
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-13,177.0,186.84025695931476
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-14,184.0,182.7563169164882
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-15,179.0,184.79828693790148
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-16,184.0,186.84025695931476
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-17,182.0,186.84025695931476
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-18,184.0,185.81927194860813
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-19,184.0,186.84025695931476
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-20,180.0,183.77730192719486
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-21,184.0,183.77730192719486
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-22,184.0,185.81927194860813
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-23,183.0,184.79828693790148
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-24,182.0,186.84025695931476
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-25,182.0,184.79828693790148
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-26,180.0,186.84025695931476
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-27,179.0,181.73533190578158
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-28,174.0,182.7563169164882
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-29,173.0,181.73533190578158
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-30,174.0,174.5884368308351
+Resort Hotel,rooms_occupied,Naive + Drift,2017-08-31,170.0,186.84025695931476
+Resort Hotel,rooms_occupied,Prophet,2017-06-03,173.0,202.45896881570206
+Resort Hotel,rooms_occupied,Prophet,2017-06-04,169.0,181.05830740810643
+Resort Hotel,rooms_occupied,Prophet,2017-06-05,163.0,185.80141457690664
+Resort Hotel,rooms_occupied,Prophet,2017-06-06,175.0,189.4054727250329
+Resort Hotel,rooms_occupied,Prophet,2017-06-07,166.0,190.50291818951996
+Resort Hotel,rooms_occupied,Prophet,2017-06-08,165.0,192.4899836012711
+Resort Hotel,rooms_occupied,Prophet,2017-06-09,164.0,193.6704864697364
+Resort Hotel,rooms_occupied,Prophet,2017-06-10,178.0,208.7658185667479
+Resort Hotel,rooms_occupied,Prophet,2017-06-11,175.0,182.05329180357873
+Resort Hotel,rooms_occupied,Prophet,2017-06-12,172.0,186.12997327416534
+Resort Hotel,rooms_occupied,Prophet,2017-06-13,175.0,189.05353203279316
+Resort Hotel,rooms_occupied,Prophet,2017-06-14,176.0,189.46640091359365
+Resort Hotel,rooms_occupied,Prophet,2017-06-15,180.0,198.03557275611547
+Resort Hotel,rooms_occupied,Prophet,2017-06-16,179.0,191.3170142508396
+Resort Hotel,rooms_occupied,Prophet,2017-06-17,183.0,201.19144741083383
+Resort Hotel,rooms_occupied,Prophet,2017-06-18,169.0,178.51357710612425
+Resort Hotel,rooms_occupied,Prophet,2017-06-19,177.0,182.10222987879467
+Resort Hotel,rooms_occupied,Prophet,2017-06-20,177.0,184.61138520718146
+Resort Hotel,rooms_occupied,Prophet,2017-06-21,179.0,184.69203258900296
+Resort Hotel,rooms_occupied,Prophet,2017-06-22,180.0,185.7733185137925
+Resort Hotel,rooms_occupied,Prophet,2017-06-23,179.0,186.174715564219
+Resort Hotel,rooms_occupied,Prophet,2017-06-24,182.0,196.04112148907993
+Resort Hotel,rooms_occupied,Prophet,2017-06-25,172.0,173.4183882473921
+Resort Hotel,rooms_occupied,Prophet,2017-06-26,182.0,177.22056771172302
+Resort Hotel,rooms_occupied,Prophet,2017-06-27,181.0,180.05884475082095
+Resort Hotel,rooms_occupied,Prophet,2017-06-28,174.0,180.58018532489405
+Resort Hotel,rooms_occupied,Prophet,2017-06-29,180.0,182.2149712243335
+Resort Hotel,rooms_occupied,Prophet,2017-06-30,175.0,183.27359359311313
+Resort Hotel,rooms_occupied,Prophet,2017-07-01,176.0,193.908279478252
+Resort Hotel,rooms_occupied,Prophet,2017-07-02,170.0,172.08807344256755
+Resort Hotel,rooms_occupied,Prophet,2017-07-03,172.0,176.80707177065423
+Resort Hotel,rooms_occupied,Prophet,2017-07-04,182.0,180.6188663192567
+Resort Hotel,rooms_occupied,Prophet,2017-07-05,184.0,182.15231194033888
+Resort Hotel,rooms_occupied,Prophet,2017-07-06,183.0,184.82597507074632
+Resort Hotel,rooms_occupied,Prophet,2017-07-07,183.0,186.9294677359719
+Resort Hotel,rooms_occupied,Prophet,2017-07-08,184.0,198.6122996621429
+Resort Hotel,rooms_occupied,Prophet,2017-07-09,181.0,177.7585846785582
+Resort Hotel,rooms_occupied,Prophet,2017-07-10,182.0,183.43650216232288
+Resort Hotel,rooms_occupied,Prophet,2017-07-11,184.0,188.13844977040296
+Resort Hotel,rooms_occupied,Prophet,2017-07-12,182.0,190.4740812506838
+Resort Hotel,rooms_occupied,Prophet,2017-07-13,184.0,193.85166736280024
+Resort Hotel,rooms_occupied,Prophet,2017-07-14,179.0,196.54421183586234
+Resort Hotel,rooms_occupied,Prophet,2017-07-15,177.0,208.70531034938665
+Resort Hotel,rooms_occupied,Prophet,2017-07-16,165.0,188.1435011112738
+Resort Hotel,rooms_occupied,Prophet,2017-07-17,178.0,194.01281076366092
+Resort Hotel,rooms_occupied,Prophet,2017-07-18,181.0,198.75841240185304
+Resort Hotel,rooms_occupied,Prophet,2017-07-19,178.0,200.98667230989852
+Resort Hotel,rooms_occupied,Prophet,2017-07-20,176.0,204.1131084335368
+Resort Hotel,rooms_occupied,Prophet,2017-07-21,178.0,206.41292627534486
+Resort Hotel,rooms_occupied,Prophet,2017-07-22,177.0,218.06348300277722
+Resort Hotel,rooms_occupied,Prophet,2017-07-23,172.0,196.81784952226064
+Resort Hotel,rooms_occupied,Prophet,2017-07-24,185.0,201.93598710666765
+Resort Hotel,rooms_occupied,Prophet,2017-07-25,183.0,205.8354466353308
+Resort Hotel,rooms_occupied,Prophet,2017-07-26,178.0,207.1379612028466
+Resort Hotel,rooms_occupied,Prophet,2017-07-27,178.0,209.2835517556852
+Resort Hotel,rooms_occupied,Prophet,2017-07-28,182.0,210.56505686933696
+Resort Hotel,rooms_occupied,Prophet,2017-07-29,177.0,221.19681162254003
+Resort Hotel,rooms_occupied,Prophet,2017-07-30,177.0,198.88707725298735
+Resort Hotel,rooms_occupied,Prophet,2017-07-31,166.0,203.00956086393876
+Resort Hotel,rooms_occupied,Prophet,2017-08-01,184.0,205.95893312813539
+Resort Hotel,rooms_occupied,Prophet,2017-08-02,185.0,206.3738160295004
+Resort Hotel,rooms_occupied,Prophet,2017-08-03,178.0,207.71696235829137
+Resort Hotel,rooms_occupied,Prophet,2017-08-04,183.0,208.29378701148667
+Resort Hotel,rooms_occupied,Prophet,2017-08-05,181.0,218.34735068384748
+Resort Hotel,rooms_occupied,Prophet,2017-08-06,178.0,195.52982888046648
+Resort Hotel,rooms_occupied,Prophet,2017-08-07,184.0,199.3146253432549
+Resort Hotel,rooms_occupied,Prophet,2017-08-08,184.0,202.05703270863043
+Resort Hotel,rooms_occupied,Prophet,2017-08-09,183.0,202.39400663438812
+Resort Hotel,rooms_occupied,Prophet,2017-08-10,178.0,203.79086815605518
+Resort Hotel,rooms_occupied,Prophet,2017-08-11,183.0,204.54433252181258
+Resort Hotel,rooms_occupied,Prophet,2017-08-12,184.0,214.9043285072813
+Resort Hotel,rooms_occupied,Prophet,2017-08-13,177.0,192.4450589995483
+Resort Hotel,rooms_occupied,Prophet,2017-08-14,184.0,196.718267542081
+Resort Hotel,rooms_occupied,Prophet,2017-08-15,179.0,199.66994286265685
+Resort Hotel,rooms_occupied,Prophet,2017-08-16,184.0,200.96566391131753
+Resort Hotel,rooms_occupied,Prophet,2017-08-17,182.0,203.00780821905894
+Resort Hotel,rooms_occupied,Prophet,2017-08-18,184.0,204.4200305895195
+Resort Hotel,rooms_occupied,Prophet,2017-08-19,184.0,215.44804268707423
+Resort Hotel,rooms_occupied,Prophet,2017-08-20,180.0,193.58022163463556
+Resort Hotel,rooms_occupied,Prophet,2017-08-21,184.0,198.4422517803842
+Resort Hotel,rooms_occupied,Prophet,2017-08-22,184.0,202.2693066308154
+Resort Hotel,rooms_occupied,Prophet,2017-08-23,183.0,203.66049123725043
+Resort Hotel,rooms_occupied,Prophet,2017-08-24,182.0,206.05951472182753
+Resort Hotel,rooms_occupied,Prophet,2017-08-25,182.0,207.72744051618002
+Resort Hotel,rooms_occupied,Prophet,2017-08-26,180.0,218.91868298096443
+Resort Hotel,rooms_occupied,Prophet,2017-08-27,179.0,197.05152036434924
+Resort Hotel,rooms_occupied,Prophet,2017-08-28,174.0,201.84368960375207
+Resort Hotel,rooms_occupied,Prophet,2017-08-29,173.0,205.489902521465
+Resort Hotel,rooms_occupied,Prophet,2017-08-30,174.0,206.59309092932824
+Resort Hotel,rooms_occupied,Prophet,2017-08-31,170.0,208.6114410359345
+Resort Hotel,rooms_occupied,LightGBM,2017-06-03,173.0,176.741479112915
+Resort Hotel,rooms_occupied,LightGBM,2017-06-04,169.0,167.04096404428415
+Resort Hotel,rooms_occupied,LightGBM,2017-06-05,163.0,174.74744316396584
+Resort Hotel,rooms_occupied,LightGBM,2017-06-06,175.0,177.3384408934757
+Resort Hotel,rooms_occupied,LightGBM,2017-06-07,166.0,177.43106861158836
+Resort Hotel,rooms_occupied,LightGBM,2017-06-08,165.0,174.24144467206565
+Resort Hotel,rooms_occupied,LightGBM,2017-06-09,164.0,177.05936226357545
+Resort Hotel,rooms_occupied,LightGBM,2017-06-10,178.0,176.82656153036532
+Resort Hotel,rooms_occupied,LightGBM,2017-06-11,175.0,169.57920753216655
+Resort Hotel,rooms_occupied,LightGBM,2017-06-12,172.0,174.30409891996834
+Resort Hotel,rooms_occupied,LightGBM,2017-06-13,175.0,173.27030274923047
+Resort Hotel,rooms_occupied,LightGBM,2017-06-14,176.0,174.95304518084413
+Resort Hotel,rooms_occupied,LightGBM,2017-06-15,180.0,172.26446589760093
+Resort Hotel,rooms_occupied,LightGBM,2017-06-16,179.0,175.74464126947802
+Resort Hotel,rooms_occupied,LightGBM,2017-06-17,183.0,178.43269174002793
+Resort Hotel,rooms_occupied,LightGBM,2017-06-18,169.0,171.46387642627192
+Resort Hotel,rooms_occupied,LightGBM,2017-06-19,177.0,175.61668451363474
+Resort Hotel,rooms_occupied,LightGBM,2017-06-20,177.0,176.79881017823377
+Resort Hotel,rooms_occupied,LightGBM,2017-06-21,179.0,177.8244372933953
+Resort Hotel,rooms_occupied,LightGBM,2017-06-22,180.0,179.2961516512616
+Resort Hotel,rooms_occupied,LightGBM,2017-06-23,179.0,178.22258537514696
+Resort Hotel,rooms_occupied,LightGBM,2017-06-24,182.0,179.81403943576896
+Resort Hotel,rooms_occupied,LightGBM,2017-06-25,172.0,172.79938911768326
+Resort Hotel,rooms_occupied,LightGBM,2017-06-26,182.0,173.33290703225236
+Resort Hotel,rooms_occupied,LightGBM,2017-06-27,181.0,176.35942296333874
+Resort Hotel,rooms_occupied,LightGBM,2017-06-28,174.0,177.43131924766334
+Resort Hotel,rooms_occupied,LightGBM,2017-06-29,180.0,172.96381420874206
+Resort Hotel,rooms_occupied,LightGBM,2017-06-30,175.0,178.2979891318349
+Resort Hotel,rooms_occupied,LightGBM,2017-07-01,176.0,178.25935745010122
+Resort Hotel,rooms_occupied,LightGBM,2017-07-02,170.0,169.1104871023671
+Resort Hotel,rooms_occupied,LightGBM,2017-07-03,172.0,174.5309376845346
+Resort Hotel,rooms_occupied,LightGBM,2017-07-04,182.0,173.5875408412466
+Resort Hotel,rooms_occupied,LightGBM,2017-07-05,184.0,176.54010020434166
+Resort Hotel,rooms_occupied,LightGBM,2017-07-06,183.0,174.36464433501146
+Resort Hotel,rooms_occupied,LightGBM,2017-07-07,183.0,177.33934818338133
+Resort Hotel,rooms_occupied,LightGBM,2017-07-08,184.0,180.3403137473737
+Resort Hotel,rooms_occupied,LightGBM,2017-07-09,181.0,177.95558268978013
+Resort Hotel,rooms_occupied,LightGBM,2017-07-10,182.0,180.05418014955856
+Resort Hotel,rooms_occupied,LightGBM,2017-07-11,184.0,181.68516539213022
+Resort Hotel,rooms_occupied,LightGBM,2017-07-12,182.0,182.0977861691924
+Resort Hotel,rooms_occupied,LightGBM,2017-07-13,184.0,182.89982915095658
+Resort Hotel,rooms_occupied,LightGBM,2017-07-14,179.0,184.8521542815932
+Resort Hotel,rooms_occupied,LightGBM,2017-07-15,177.0,182.8637017020993
+Resort Hotel,rooms_occupied,LightGBM,2017-07-16,165.0,179.09523872894647
+Resort Hotel,rooms_occupied,LightGBM,2017-07-17,178.0,179.98890653917172
+Resort Hotel,rooms_occupied,LightGBM,2017-07-18,181.0,182.03053200401504
+Resort Hotel,rooms_occupied,LightGBM,2017-07-19,178.0,182.26666666676007
+Resort Hotel,rooms_occupied,LightGBM,2017-07-20,176.0,182.9084040555479
+Resort Hotel,rooms_occupied,LightGBM,2017-07-21,178.0,183.9472889393541
+Resort Hotel,rooms_occupied,LightGBM,2017-07-22,177.0,182.66974258709456
+Resort Hotel,rooms_occupied,LightGBM,2017-07-23,172.0,177.23926302976557
+Resort Hotel,rooms_occupied,LightGBM,2017-07-24,185.0,180.11517105613763
+Resort Hotel,rooms_occupied,LightGBM,2017-07-25,183.0,181.22369753081657
+Resort Hotel,rooms_occupied,LightGBM,2017-07-26,178.0,181.1240209343261
+Resort Hotel,rooms_occupied,LightGBM,2017-07-27,178.0,182.9364678198408
+Resort Hotel,rooms_occupied,LightGBM,2017-07-28,182.0,180.50933392472632
+Resort Hotel,rooms_occupied,LightGBM,2017-07-29,177.0,179.18386210246155
+Resort Hotel,rooms_occupied,LightGBM,2017-07-30,177.0,175.65093419435985
+Resort Hotel,rooms_occupied,LightGBM,2017-07-31,166.0,179.70220610801974
+Resort Hotel,rooms_occupied,LightGBM,2017-08-01,184.0,182.11367647248096
+Resort Hotel,rooms_occupied,LightGBM,2017-08-02,185.0,181.65290299847607
+Resort Hotel,rooms_occupied,LightGBM,2017-08-03,178.0,182.3578769598926
+Resort Hotel,rooms_occupied,LightGBM,2017-08-04,183.0,176.15610551539336
+Resort Hotel,rooms_occupied,LightGBM,2017-08-05,181.0,182.5799132561942
+Resort Hotel,rooms_occupied,LightGBM,2017-08-06,178.0,179.22617221142
+Resort Hotel,rooms_occupied,LightGBM,2017-08-07,184.0,181.01526856703106
+Resort Hotel,rooms_occupied,LightGBM,2017-08-08,184.0,181.7540373978753
+Resort Hotel,rooms_occupied,LightGBM,2017-08-09,183.0,182.2836246006396
+Resort Hotel,rooms_occupied,LightGBM,2017-08-10,178.0,181.86156553291684
+Resort Hotel,rooms_occupied,LightGBM,2017-08-11,183.0,181.5415904957608
+Resort Hotel,rooms_occupied,LightGBM,2017-08-12,184.0,183.35913879703747
+Resort Hotel,rooms_occupied,LightGBM,2017-08-13,177.0,181.71375707979124
+Resort Hotel,rooms_occupied,LightGBM,2017-08-14,184.0,178.9306924925687
+Resort Hotel,rooms_occupied,LightGBM,2017-08-15,179.0,180.45334494983214
+Resort Hotel,rooms_occupied,LightGBM,2017-08-16,184.0,177.9556779453666
+Resort Hotel,rooms_occupied,LightGBM,2017-08-17,182.0,179.49550356835897
+Resort Hotel,rooms_occupied,LightGBM,2017-08-18,184.0,184.38349722028462
+Resort Hotel,rooms_occupied,LightGBM,2017-08-19,184.0,184.48403612245178
+Resort Hotel,rooms_occupied,LightGBM,2017-08-20,180.0,178.2859660833035
+Resort Hotel,rooms_occupied,LightGBM,2017-08-21,184.0,180.61501520400142
+Resort Hotel,rooms_occupied,LightGBM,2017-08-22,184.0,182.39251982448874
+Resort Hotel,rooms_occupied,LightGBM,2017-08-23,183.0,180.82365410304084
+Resort Hotel,rooms_occupied,LightGBM,2017-08-24,182.0,181.89558175325226
+Resort Hotel,rooms_occupied,LightGBM,2017-08-25,182.0,180.57194113485573
+Resort Hotel,rooms_occupied,LightGBM,2017-08-26,180.0,185.68067978005988
+Resort Hotel,rooms_occupied,LightGBM,2017-08-27,179.0,182.79662581344576
+Resort Hotel,rooms_occupied,LightGBM,2017-08-28,174.0,178.57410226428908
+Resort Hotel,rooms_occupied,LightGBM,2017-08-29,173.0,181.9021659379783
+Resort Hotel,rooms_occupied,LightGBM,2017-08-30,174.0,180.56302037860033
+Resort Hotel,rooms_occupied,LightGBM,2017-08-31,170.0,182.80366910984264
+Resort Hotel,rooms_occupied,Ensemble,2017-06-03,173.0,180.76988302540823
+Resort Hotel,rooms_occupied,Ensemble,2017-06-04,169.0,171.32519294291296
+Resort Hotel,rooms_occupied,Ensemble,2017-06-05,163.0,179.77286505093366
+Resort Hotel,rooms_occupied,Ensemble,2017-06-06,175.0,182.08934892639525
+Resort Hotel,rooms_occupied,Ensemble,2017-06-07,166.0,181.62517028009825
+Resort Hotel,rooms_occupied,Ensemble,2017-06-08,165.0,180.0303583103369
+Resort Hotel,rooms_occupied,Ensemble,2017-06-09,164.0,181.43931710609178
+Resort Hotel,rooms_occupied,Ensemble,2017-06-10,178.0,180.8124242341334
+Resort Hotel,rooms_occupied,Ensemble,2017-06-11,175.0,171.06283717079418
+Resort Hotel,rooms_occupied,Ensemble,2017-06-12,172.0,180.06168543428822
+Resort Hotel,rooms_occupied,Ensemble,2017-06-13,175.0,180.0552798542726
+Resort Hotel,rooms_occupied,Ensemble,2017-06-14,176.0,180.89665107007943
+Resort Hotel,rooms_occupied,Ensemble,2017-06-15,180.0,175.97891389098461
+Resort Hotel,rooms_occupied,Ensemble,2017-06-16,179.0,180.78195660904308
+Resort Hotel,rooms_occupied,Ensemble,2017-06-17,183.0,179.57351931755142
+Resort Hotel,rooms_occupied,Ensemble,2017-06-18,169.0,174.04714163926013
+Resort Hotel,rooms_occupied,Ensemble,2017-06-19,177.0,177.1445306936482
+Resort Hotel,rooms_occupied,Ensemble,2017-06-20,177.0,179.77756354736098
+Resort Hotel,rooms_occupied,Ensemble,2017-06-21,179.0,180.29037710494174
+Resort Hotel,rooms_occupied,Ensemble,2017-06-22,180.0,180.00524927316826
+Resort Hotel,rooms_occupied,Ensemble,2017-06-23,179.0,179.97895864046427
+Resort Hotel,rooms_occupied,Ensemble,2017-06-24,182.0,182.81665569218853
+Resort Hotel,rooms_occupied,Ensemble,2017-06-25,172.0,179.819823038499
+Resort Hotel,rooms_occupied,Ensemble,2017-06-26,182.0,179.06559698507692
+Resort Hotel,rooms_occupied,Ensemble,2017-06-27,181.0,180.5788549506201
+Resort Hotel,rooms_occupied,Ensemble,2017-06-28,174.0,179.58332557672247
+Resort Hotel,rooms_occupied,Ensemble,2017-06-29,180.0,178.88105057332177
+Resort Hotel,rooms_occupied,Ensemble,2017-06-30,175.0,181.03764552951486
+Resort Hotel,rooms_occupied,Ensemble,2017-07-01,176.0,182.54980720470797
+Resort Hotel,rooms_occupied,Ensemble,2017-07-02,170.0,168.27601442912788
+Resort Hotel,rooms_occupied,Ensemble,2017-07-03,172.0,179.15411980586472
+Resort Hotel,rooms_occupied,Ensemble,2017-07-04,182.0,179.70340639492736
+Resort Hotel,rooms_occupied,Ensemble,2017-07-05,184.0,180.66919357112158
+Resort Hotel,rooms_occupied,Ensemble,2017-07-06,183.0,178.56048062574985
+Resort Hotel,rooms_occupied,Ensemble,2017-07-07,183.0,180.04783254993475
+Resort Hotel,rooms_occupied,Ensemble,2017-07-08,184.0,183.59028535334423
+Resort Hotel,rooms_occupied,Ensemble,2017-07-09,181.0,180.35594980313417
+Resort Hotel,rooms_occupied,Ensemble,2017-07-10,182.0,182.93672604908335
+Resort Hotel,rooms_occupied,Ensemble,2017-07-11,184.0,184.3425826960651
+Resort Hotel,rooms_occupied,Ensemble,2017-07-12,182.0,183.95852905890027
+Resort Hotel,rooms_occupied,Ensemble,2017-07-13,184.0,182.3175805283691
+Resort Hotel,rooms_occupied,Ensemble,2017-07-14,179.0,185.33571311510065
+Resort Hotel,rooms_occupied,Ensemble,2017-07-15,177.0,184.3414868253537
+Resort Hotel,rooms_occupied,Ensemble,2017-07-16,165.0,178.88380780130404
+Resort Hotel,rooms_occupied,Ensemble,2017-07-17,178.0,181.8831042331833
+Resort Hotel,rooms_occupied,Ensemble,2017-07-18,181.0,180.35145443883835
+Resort Hotel,rooms_occupied,Ensemble,2017-07-19,178.0,182.51149179162414
+Resort Hotel,rooms_occupied,Ensemble,2017-07-20,176.0,183.85334549672467
+Resort Hotel,rooms_occupied,Ensemble,2017-07-21,178.0,185.39377294933445
+Resort Hotel,rooms_occupied,Ensemble,2017-07-22,177.0,184.83487129354728
+Resort Hotel,rooms_occupied,Ensemble,2017-07-23,172.0,178.46631245706692
+Resort Hotel,rooms_occupied,Ensemble,2017-07-24,185.0,180.41475897560628
+Resort Hotel,rooms_occupied,Ensemble,2017-07-25,183.0,182.5004997290057
+Resort Hotel,rooms_occupied,Ensemble,2017-07-26,178.0,182.45066143076048
+Resort Hotel,rooms_occupied,Ensemble,2017-07-27,178.0,181.82540735745786
+Resort Hotel,rooms_occupied,Ensemble,2017-07-28,182.0,182.6538104313139
+Resort Hotel,rooms_occupied,Ensemble,2017-07-29,177.0,178.9281194880616
+Resort Hotel,rooms_occupied,Ensemble,2017-07-30,177.0,174.60919300724416
+Resort Hotel,rooms_occupied,Ensemble,2017-07-31,166.0,181.7397540176073
+Resort Hotel,rooms_occupied,Ensemble,2017-08-01,184.0,184.47696671589785
+Resort Hotel,rooms_occupied,Ensemble,2017-08-02,185.0,183.7360874735421
+Resort Hotel,rooms_occupied,Ensemble,2017-08-03,178.0,184.59906695960368
+Resort Hotel,rooms_occupied,Ensemble,2017-08-04,183.0,181.49818123735406
+Resort Hotel,rooms_occupied,Ensemble,2017-08-05,181.0,183.17860759169452
+Resort Hotel,rooms_occupied,Ensemble,2017-08-06,178.0,180.48075205860079
+Resort Hotel,rooms_occupied,Ensemble,2017-08-07,184.0,183.9277627631729
+Resort Hotel,rooms_occupied,Ensemble,2017-08-08,184.0,184.29714717859503
+Resort Hotel,rooms_occupied,Ensemble,2017-08-09,183.0,184.5619407799772
+Resort Hotel,rooms_occupied,Ensemble,2017-08-10,178.0,182.30894122470252
+Resort Hotel,rooms_occupied,Ensemble,2017-08-11,183.0,183.68043122218447
+Resort Hotel,rooms_occupied,Ensemble,2017-08-12,184.0,185.09969787817613
+Resort Hotel,rooms_occupied,Ensemble,2017-08-13,177.0,184.277007019553
+Resort Hotel,rooms_occupied,Ensemble,2017-08-14,184.0,180.84350470452847
+Resort Hotel,rooms_occupied,Ensemble,2017-08-15,179.0,182.62581594386683
+Resort Hotel,rooms_occupied,Ensemble,2017-08-16,184.0,182.39796745234068
+Resort Hotel,rooms_occupied,Ensemble,2017-08-17,182.0,183.16788026383688
+Resort Hotel,rooms_occupied,Ensemble,2017-08-18,184.0,185.10138458444638
+Resort Hotel,rooms_occupied,Ensemble,2017-08-19,184.0,185.66214654088327
+Resort Hotel,rooms_occupied,Ensemble,2017-08-20,180.0,181.03163400524917
+Resort Hotel,rooms_occupied,Ensemble,2017-08-21,184.0,182.19615856559813
+Resort Hotel,rooms_occupied,Ensemble,2017-08-22,184.0,184.10589588654844
+Resort Hotel,rooms_occupied,Ensemble,2017-08-23,183.0,182.81097052047116
+Resort Hotel,rooms_occupied,Ensemble,2017-08-24,182.0,184.3679193562835
+Resort Hotel,rooms_occupied,Ensemble,2017-08-25,182.0,182.6851140363786
+Resort Hotel,rooms_occupied,Ensemble,2017-08-26,180.0,186.26046836968732
+Resort Hotel,rooms_occupied,Ensemble,2017-08-27,179.0,182.26597885961365
+Resort Hotel,rooms_occupied,Ensemble,2017-08-28,174.0,180.66520959038866
+Resort Hotel,rooms_occupied,Ensemble,2017-08-29,173.0,181.81874892187994
+Resort Hotel,rooms_occupied,Ensemble,2017-08-30,174.0,177.5757286047177
+Resort Hotel,rooms_occupied,Ensemble,2017-08-31,170.0,184.8219630345787
+Resort Hotel,revenue,Seasonal Naive,2017-06-03,18888.76,16142.79
+Resort Hotel,revenue,Seasonal Naive,2017-06-04,17769.27,15071.41
+Resort Hotel,revenue,Seasonal Naive,2017-06-05,16862.63,16032.29
+Resort Hotel,revenue,Seasonal Naive,2017-06-06,17947.88,16721.09
+Resort Hotel,revenue,Seasonal Naive,2017-06-07,16922.84,16720.920000000002
+Resort Hotel,revenue,Seasonal Naive,2017-06-08,17076.0,16883.63
+Resort Hotel,revenue,Seasonal Naive,2017-06-09,17473.08,17826.71
+Resort Hotel,revenue,Seasonal Naive,2017-06-10,20871.69,17016.47
+Resort Hotel,revenue,Seasonal Naive,2017-06-11,19289.19,15872.380000000001
+Resort Hotel,revenue,Seasonal Naive,2017-06-12,18601.25,17152.76
+Resort Hotel,revenue,Seasonal Naive,2017-06-13,18773.56,17013.96
+Resort Hotel,revenue,Seasonal Naive,2017-06-14,19959.26,16501.1
+Resort Hotel,revenue,Seasonal Naive,2017-06-15,20562.93,16627.95
+Resort Hotel,revenue,Seasonal Naive,2017-06-16,20900.5,17417.81
+Resort Hotel,revenue,Seasonal Naive,2017-06-17,21755.48,17491.85
+Resort Hotel,revenue,Seasonal Naive,2017-06-18,19380.59,16142.710000000001
+Resort Hotel,revenue,Seasonal Naive,2017-06-19,20582.77,16412.91
+Resort Hotel,revenue,Seasonal Naive,2017-06-20,21094.0,16257.22
+Resort Hotel,revenue,Seasonal Naive,2017-06-21,21246.39,15857.12
+Resort Hotel,revenue,Seasonal Naive,2017-06-22,21646.46,15068.9
+Resort Hotel,revenue,Seasonal Naive,2017-06-23,22148.78,15079.86
+Resort Hotel,revenue,Seasonal Naive,2017-06-24,22427.78,17435.57
+Resort Hotel,revenue,Seasonal Naive,2017-06-25,19490.05,17346.52
+Resort Hotel,revenue,Seasonal Naive,2017-06-26,20356.45,16763.04
+Resort Hotel,revenue,Seasonal Naive,2017-06-27,20304.99,15868.64
+Resort Hotel,revenue,Seasonal Naive,2017-06-28,19470.25,15611.539999999999
+Resort Hotel,revenue,Seasonal Naive,2017-06-29,20732.45,17611.66
+Resort Hotel,revenue,Seasonal Naive,2017-06-30,21576.87,17751.55
+Resort Hotel,revenue,Seasonal Naive,2017-07-01,22555.69,18026.47
+Resort Hotel,revenue,Seasonal Naive,2017-07-02,21764.07,15962.41
+Resort Hotel,revenue,Seasonal Naive,2017-07-03,22282.09,18150.67
+Resort Hotel,revenue,Seasonal Naive,2017-07-04,24008.22,18881.54
+Resort Hotel,revenue,Seasonal Naive,2017-07-05,24567.77,19409.42
+Resort Hotel,revenue,Seasonal Naive,2017-07-06,24604.04,19333.74
+Resort Hotel,revenue,Seasonal Naive,2017-07-07,25063.6,20261.27
+Resort Hotel,revenue,Seasonal Naive,2017-07-08,26211.98,21107.86
+Resort Hotel,revenue,Seasonal Naive,2017-07-09,26373.1,20566.27
+Resort Hotel,revenue,Seasonal Naive,2017-07-10,27728.33,21454.739999999998
+Resort Hotel,revenue,Seasonal Naive,2017-07-11,28523.69,22111.09
+Resort Hotel,revenue,Seasonal Naive,2017-07-12,28306.44,22209.88
+Resort Hotel,revenue,Seasonal Naive,2017-07-13,30049.21,23423.19
+Resort Hotel,revenue,Seasonal Naive,2017-07-14,30773.670000000002,26085.23
+Resort Hotel,revenue,Seasonal Naive,2017-07-15,31635.44,26945.04
+Resort Hotel,revenue,Seasonal Naive,2017-07-16,29387.4,26688.5
+Resort Hotel,revenue,Seasonal Naive,2017-07-17,32295.12,28140.01
+Resort Hotel,revenue,Seasonal Naive,2017-07-18,32525.079999999998,27709.89
+Resort Hotel,revenue,Seasonal Naive,2017-07-19,32239.28,28068.67
+Resort Hotel,revenue,Seasonal Naive,2017-07-20,32266.98,29485.27
+Resort Hotel,revenue,Seasonal Naive,2017-07-21,32277.829999999998,29831.52
+Resort Hotel,revenue,Seasonal Naive,2017-07-22,32261.59,30536.32
+Resort Hotel,revenue,Seasonal Naive,2017-07-23,31680.15,28735.35
+Resort Hotel,revenue,Seasonal Naive,2017-07-24,34309.88,28879.97
+Resort Hotel,revenue,Seasonal Naive,2017-07-25,34239.4,29142.89
+Resort Hotel,revenue,Seasonal Naive,2017-07-26,33274.67,29358.84
+Resort Hotel,revenue,Seasonal Naive,2017-07-27,33424.3,29853.0
+Resort Hotel,revenue,Seasonal Naive,2017-07-28,33738.25,30643.75
+Resort Hotel,revenue,Seasonal Naive,2017-07-29,33174.17,30546.97
+Resort Hotel,revenue,Seasonal Naive,2017-07-30,31860.94,28570.36
+Resort Hotel,revenue,Seasonal Naive,2017-07-31,30641.67,29830.01
+Resort Hotel,revenue,Seasonal Naive,2017-08-01,35239.14,31110.89
+Resort Hotel,revenue,Seasonal Naive,2017-08-02,35948.37,31660.62
+Resort Hotel,revenue,Seasonal Naive,2017-08-03,35475.54,33326.17
+Resort Hotel,revenue,Seasonal Naive,2017-08-04,36951.71,34408.31
+Resort Hotel,revenue,Seasonal Naive,2017-08-05,36181.0,34211.53
+Resort Hotel,revenue,Seasonal Naive,2017-08-06,35927.57,33101.44
+Resort Hotel,revenue,Seasonal Naive,2017-08-07,36690.66,33828.45
+Resort Hotel,revenue,Seasonal Naive,2017-08-08,36682.97,33625.94
+Resort Hotel,revenue,Seasonal Naive,2017-08-09,36832.94,34403.59
+Resort Hotel,revenue,Seasonal Naive,2017-08-10,35791.18,34889.85
+Resort Hotel,revenue,Seasonal Naive,2017-08-11,36797.08,35067.409999999996
+Resort Hotel,revenue,Seasonal Naive,2017-08-12,36962.19,34750.85
+Resort Hotel,revenue,Seasonal Naive,2017-08-13,34506.57,35018.09
+Resort Hotel,revenue,Seasonal Naive,2017-08-14,35972.94,33233.08
+Resort Hotel,revenue,Seasonal Naive,2017-08-15,33798.75,33880.04
+Resort Hotel,revenue,Seasonal Naive,2017-08-16,35661.96,35003.54
+Resort Hotel,revenue,Seasonal Naive,2017-08-17,36090.52,35226.72
+Resort Hotel,revenue,Seasonal Naive,2017-08-18,37344.73,34666.2
+Resort Hotel,revenue,Seasonal Naive,2017-08-19,37692.69,35175.71
+Resort Hotel,revenue,Seasonal Naive,2017-08-20,35912.07,33841.46
+Resort Hotel,revenue,Seasonal Naive,2017-08-21,37276.34,34380.75
+Resort Hotel,revenue,Seasonal Naive,2017-08-22,37424.43,34250.18
+Resort Hotel,revenue,Seasonal Naive,2017-08-23,37589.92,33596.1
+Resort Hotel,revenue,Seasonal Naive,2017-08-24,37306.45,32919.55
+Resort Hotel,revenue,Seasonal Naive,2017-08-25,37126.29,32191.32
+Resort Hotel,revenue,Seasonal Naive,2017-08-26,35891.25,30767.079999999998
+Resort Hotel,revenue,Seasonal Naive,2017-08-27,34394.38,29919.61
+Resort Hotel,revenue,Seasonal Naive,2017-08-28,33215.19,27123.13
+Resort Hotel,revenue,Seasonal Naive,2017-08-29,32169.28,25826.07
+Resort Hotel,revenue,Seasonal Naive,2017-08-30,30788.8,23577.22
+Resort Hotel,revenue,Seasonal Naive,2017-08-31,29082.2,24351.32
+Resort Hotel,revenue,Naive + Drift,2017-06-03,18888.76,20104.077032053294
+Resort Hotel,revenue,Naive + Drift,2017-06-04,17769.27,18769.790576576805
+Resort Hotel,revenue,Naive + Drift,2017-06-05,16862.63,19966.461383702426
+Resort Hotel,revenue,Naive + Drift,2017-06-06,17947.88,20824.28634826421
+Resort Hotel,revenue,Naive + Drift,2017-06-07,16922.84,20824.074631882133
+Resort Hotel,revenue,Naive + Drift,2017-06-08,17076.0,21026.712117340678
+Resort Hotel,revenue,Naive + Drift,2017-06-09,17473.08,22201.21497387222
+Resort Hotel,revenue,Naive + Drift,2017-06-10,20871.69,21192.149789077594
+Resort Hotel,revenue,Naive + Drift,2017-06-11,19289.19,19767.310991595754
+Resort Hotel,revenue,Naive + Drift,2017-06-12,18601.25,21361.884057980213
+Resort Hotel,revenue,Naive + Drift,2017-06-13,18773.56,21189.02385896573
+Resort Hotel,revenue,Naive + Drift,2017-06-14,19959.26,20550.312895950115
+Resort Hotel,revenue,Naive + Drift,2017-06-15,20562.93,20708.290678694982
+Resort Hotel,revenue,Naive + Drift,2017-06-16,20900.5,21691.974805449874
+Resort Hotel,revenue,Naive + Drift,2017-06-17,21755.48,21784.183516797366
+Resort Hotel,revenue,Naive + Drift,2017-06-18,19380.59,20103.977400814667
+Resort Hotel,revenue,Naive + Drift,2017-06-19,20582.77,20440.481909270813
+Resort Hotel,revenue,Naive + Drift,2017-06-20,21094.0,20246.587065001615
+Resort Hotel,revenue,Naive + Drift,2017-06-21,21246.39,19748.306332828026
+Resort Hotel,revenue,Naive + Drift,2017-06-22,21646.46,18766.664646464946
+Resort Hotel,revenue,Naive + Drift,2017-06-23,22148.78,18780.31412615658
+Resort Hotel,revenue,Naive + Drift,2017-06-24,22427.78,21714.092940424634
+Resort Hotel,revenue,Naive + Drift,2017-06-25,19490.05,21603.190917930115
+Resort Hotel,revenue,Naive + Drift,2017-06-26,20356.45,20876.530479018227
+Resort Hotel,revenue,Naive + Drift,2017-06-27,20304.99,19762.653231190034
+Resort Hotel,revenue,Naive + Drift,2017-06-28,19470.25,19442.46333805874
+Resort Hotel,revenue,Naive + Drift,2017-06-29,20732.45,21933.393750543226
+Resort Hotel,revenue,Naive + Drift,2017-06-30,21576.87,22107.611425183975
+Resort Hotel,revenue,Naive + Drift,2017-07-01,22555.69,22449.994176719003
+Resort Hotel,revenue,Naive + Drift,2017-07-02,21764.07,19879.433496763435
+Resort Hotel,revenue,Naive + Drift,2017-07-03,22282.09,22604.671674684407
+Resort Hotel,revenue,Naive + Drift,2017-07-04,24008.22,23514.890216858148
+Resort Hotel,revenue,Naive + Drift,2017-07-05,24567.77,24172.306944925615
+Resort Hotel,revenue,Naive + Drift,2017-07-06,24604.04,24078.05579318631
+Resort Hotel,revenue,Naive + Drift,2017-07-07,25063.6,25233.192827710107
+Resort Hotel,revenue,Naive + Drift,2017-07-08,26211.98,26287.527956554994
+Resort Hotel,revenue,Naive + Drift,2017-07-09,26373.1,25613.036924968153
+Resort Hotel,revenue,Naive + Drift,2017-07-10,27728.33,26719.52900723326
+Resort Hotel,revenue,Naive + Drift,2017-07-11,28523.69,27536.941050627756
+Resort Hotel,revenue,Naive + Drift,2017-07-12,28306.44,27659.97317642488
+Resort Hotel,revenue,Naive + Drift,2017-07-13,30049.21,29171.01790312705
+Resort Hotel,revenue,Naive + Drift,2017-07-14,30773.670000000002,32486.2971839953
+Resort Hotel,revenue,Naive + Drift,2017-07-15,31635.44,33557.096375022986
+Resort Hotel,revenue,Naive + Drift,2017-07-16,29387.4,33237.60390056206
+Resort Hotel,revenue,Naive + Drift,2017-07-17,32295.12,35045.300640270354
+Resort Hotel,revenue,Naive + Drift,2017-07-18,32525.079999999998,34509.633285802716
+Resort Hotel,revenue,Naive + Drift,2017-07-19,32239.28,34956.45448322646
+Resort Hotel,revenue,Naive + Drift,2017-07-20,32266.98,36720.67464117974
+Resort Hotel,revenue,Naive + Drift,2017-07-21,32277.829999999998,37151.89109585384
+Resort Hotel,revenue,Naive + Drift,2017-07-22,32261.59,38029.64230814063
+Resort Hotel,revenue,Naive + Drift,2017-07-23,31680.15,35786.73141030841
+Resort Hotel,revenue,Naive + Drift,2017-07-24,34309.88,35966.83978193287
+Resort Hotel,revenue,Naive + Drift,2017-07-25,34239.4,36294.27784767414
+Resort Hotel,revenue,Naive + Drift,2017-07-26,33274.67,36563.21992243766
+Resort Hotel,revenue,Naive + Drift,2017-07-27,33424.3,37178.64208342467
+Resort Hotel,revenue,Naive + Drift,2017-07-28,33738.25,38163.43460770926
+Resort Hotel,revenue,Naive + Drift,2017-07-29,33174.17,38042.905716782596
+Resort Hotel,revenue,Naive + Drift,2017-07-30,31860.94,35581.25443454905
+Resort Hotel,revenue,Naive + Drift,2017-07-31,30641.67,37150.01055622479
+Resort Hotel,revenue,Naive + Drift,2017-08-01,35239.14,38745.20631785066
+Resort Hotel,revenue,Naive + Drift,2017-08-02,35948.37,39429.8348279676
+Resort Hotel,revenue,Naive + Drift,2017-08-03,35475.54,41504.094946617246
+Resort Hotel,revenue,Naive + Drift,2017-08-04,36951.71,42851.7818036888
+Resort Hotel,revenue,Naive + Drift,2017-08-05,36181.0,42606.71386448081
+Resort Hotel,revenue,Naive + Drift,2017-08-06,35927.57,41224.21834341462
+Resort Hotel,revenue,Naive + Drift,2017-08-07,36690.66,42129.629678324694
+Resort Hotel,revenue,Naive + Drift,2017-08-08,36682.97,41877.425651650185
+Resort Hotel,revenue,Naive + Drift,2017-08-09,36832.94,42845.90356060992
+Resort Hotel,revenue,Naive + Drift,2017-08-10,35791.18,43451.48713678271
+Resort Hotel,revenue,Naive + Drift,2017-08-11,36797.08,43672.618670911026
+Resort Hotel,revenue,Naive + Drift,2017-08-12,36962.19,43278.37785967166
+Resort Hotel,revenue,Naive + Drift,2017-08-13,34506.57,43611.19601229868
+Resort Hotel,revenue,Naive + Drift,2017-08-14,35972.94,41388.16154657216
+Resort Hotel,revenue,Naive + Drift,2017-08-15,33798.75,42193.87937333304
+Resort Hotel,revenue,Naive + Drift,2017-08-16,35661.96,43593.07558077375
+Resort Hotel,revenue,Naive + Drift,2017-08-17,36090.52,43871.021828728015
+Resort Hotel,revenue,Naive + Drift,2017-08-18,37344.73,43172.955555301516
+Resort Hotel,revenue,Naive + Drift,2017-08-19,37692.69,43807.49446019971
+Resort Hotel,revenue,Naive + Drift,2017-08-20,35912.07,42145.8322085061
+Resort Hotel,revenue,Naive + Drift,2017-08-21,37276.34,42817.45884198247
+Resort Hotel,revenue,Naive + Drift,2017-08-22,37424.43,42654.848206641545
+Resort Hotel,revenue,Naive + Drift,2017-08-23,37589.92,41840.263199643035
+Resort Hotel,revenue,Naive + Drift,2017-08-24,37306.45,40997.69426849572
+Resort Hotel,revenue,Naive + Drift,2017-08-25,37126.29,40090.7635571966
+Resort Hotel,revenue,Naive + Drift,2017-08-26,35891.25,38317.02861595462
+Resort Hotel,revenue,Naive + Drift,2017-08-27,34394.38,37261.59754348486
+Resort Hotel,revenue,Naive + Drift,2017-08-28,33215.19,33778.8879661072
+Resort Hotel,revenue,Naive + Drift,2017-08-29,32169.28,32163.54178646941
+Resort Hotel,revenue,Naive + Drift,2017-08-30,30788.8,29362.845399194783
+Resort Hotel,revenue,Naive + Drift,2017-08-31,29082.2,30326.902171940535
+Resort Hotel,revenue,Prophet,2017-06-03,18888.76,19797.491283851374
+Resort Hotel,revenue,Prophet,2017-06-04,17769.27,18017.729216732463
+Resort Hotel,revenue,Prophet,2017-06-05,16862.63,18546.318815751372
+Resort Hotel,revenue,Prophet,2017-06-06,17947.88,18841.288615658665
+Resort Hotel,revenue,Prophet,2017-06-07,16922.84,19042.557018607575
+Resort Hotel,revenue,Prophet,2017-06-08,17076.0,19416.352674741203
+Resort Hotel,revenue,Prophet,2017-06-09,17473.08,19757.580782341112
+Resort Hotel,revenue,Prophet,2017-06-10,20871.69,21555.700463983892
+Resort Hotel,revenue,Prophet,2017-06-11,19289.19,18546.54856041369
+Resort Hotel,revenue,Prophet,2017-06-12,18601.25,18799.695346534696
+Resort Hotel,revenue,Prophet,2017-06-13,18773.56,18833.030331485483
+Resort Hotel,revenue,Prophet,2017-06-14,19959.26,18793.58152003993
+Resort Hotel,revenue,Prophet,2017-06-15,20562.93,18582.327301946167
+Resort Hotel,revenue,Prophet,2017-06-16,20900.5,19116.280287464106
+Resort Hotel,revenue,Prophet,2017-06-17,21755.48,19836.054754727735
+Resort Hotel,revenue,Prophet,2017-06-18,19380.59,17658.261745850363
+Resort Hotel,revenue,Prophet,2017-06-19,20582.77,17857.550907087494
+Resort Hotel,revenue,Prophet,2017-06-20,21094.0,17884.23149339546
+Resort Hotel,revenue,Prophet,2017-06-21,21246.39,17887.110024465288
+Resort Hotel,revenue,Prophet,2017-06-22,21646.46,18140.6777898878
+Resort Hotel,revenue,Prophet,2017-06-23,22148.78,18443.351693605546
+Resort Hotel,revenue,Prophet,2017-06-24,22427.78,19352.85118976401
+Resort Hotel,revenue,Prophet,2017-06-25,19490.05,17399.129937352463
+Resort Hotel,revenue,Prophet,2017-06-26,20356.45,17870.556563213944
+Resort Hotel,revenue,Prophet,2017-06-27,20304.99,18204.41442688604
+Resort Hotel,revenue,Prophet,2017-06-28,19470.25,18544.7113776705
+Resort Hotel,revenue,Prophet,2017-06-29,20732.45,19160.96819037488
+Resort Hotel,revenue,Prophet,2017-06-30,21576.87,19844.60953612551
+Resort Hotel,revenue,Prophet,2017-07-01,22555.69,21148.572820583126
+Resort Hotel,revenue,Prophet,2017-07-02,21764.07,19584.586164318196
+Resort Hotel,revenue,Prophet,2017-07-03,22282.09,20451.721418344732
+Resort Hotel,revenue,Prophet,2017-07-04,24008.22,21172.204240338207
+Resort Hotel,revenue,Prophet,2017-07-05,24567.77,21884.232066478635
+Resort Hotel,revenue,Prophet,2017-07-06,24604.04,22852.373707233844
+Resort Hotel,revenue,Prophet,2017-07-07,25063.6,23862.09469980573
+Resort Hotel,revenue,Prophet,2017-07-08,26211.98,25463.556916208923
+Resort Hotel,revenue,Prophet,2017-07-09,26373.1,24153.177594221073
+Resort Hotel,revenue,Prophet,2017-07-10,27728.33,25244.467056936264
+Resort Hotel,revenue,Prophet,2017-07-11,28523.69,26149.041719909623
+Resort Hotel,revenue,Prophet,2017-07-12,28306.44,27004.326013095106
+Resort Hotel,revenue,Prophet,2017-07-13,30049.21,28075.425361612666
+Resort Hotel,revenue,Prophet,2017-07-14,30773.670000000002,29147.63834387618
+Resort Hotel,revenue,Prophet,2017-07-15,31635.44,30774.293638411695
+Resort Hotel,revenue,Prophet,2017-07-16,29387.4,29442.434895697606
+Resort Hotel,revenue,Prophet,2017-07-17,32295.12,30485.79027217437
+Resort Hotel,revenue,Prophet,2017-07-18,32525.079999999998,31310.84181192727
+Resort Hotel,revenue,Prophet,2017-07-19,32239.28,32059.274915332862
+Resort Hotel,revenue,Prophet,2017-07-20,32266.98,33001.201982469735
+Resort Hotel,revenue,Prophet,2017-07-21,32277.829999999998,33925.55547759881
+Resort Hotel,revenue,Prophet,2017-07-22,32261.59,35391.87581408475
+Resort Hotel,revenue,Prophet,2017-07-23,31680.15,33880.05730472147
+Resort Hotel,revenue,Prophet,2017-07-24,34309.88,34745.407935472824
+Resort Hotel,revenue,Prophet,2017-07-25,34239.4,35389.75765493388
+Resort Hotel,revenue,Prophet,2017-07-26,33274.67,35958.6623015613
+Resort Hotel,revenue,Prophet,2017-07-27,33424.3,36726.00881555569
+Resort Hotel,revenue,Prophet,2017-07-28,33738.25,37482.34308475504
+Resort Hotel,revenue,Prophet,2017-07-29,33174.17,38790.68397570557
+Resort Hotel,revenue,Prophet,2017-07-30,31860.94,37120.42470382636
+Resort Hotel,revenue,Prophet,2017-07-31,30641.67,37844.593618908315
+Resort Hotel,revenue,Prophet,2017-08-01,35239.14,38356.12547460896
+Resort Hotel,revenue,Prophet,2017-08-02,35948.37,38799.953713875584
+Resort Hotel,revenue,Prophet,2017-08-03,35475.54,39449.13725559908
+Resort Hotel,revenue,Prophet,2017-08-04,36951.71,40091.265366897496
+Resort Hotel,revenue,Prophet,2017-08-05,36181.0,41288.438413210264
+Resort Hotel,revenue,Prophet,2017-08-06,35927.57,39495.45969957278
+Resort Hotel,revenue,Prophet,2017-08-07,36690.66,40099.423112843564
+Resort Hotel,revenue,Prophet,2017-08-08,36682.97,40481.260587236975
+Resort Hotel,revenue,Prophet,2017-08-09,36832.94,40782.8202649002
+Resort Hotel,revenue,Prophet,2017-08-10,35791.18,41274.59403856629
+Resort Hotel,revenue,Prophet,2017-08-11,36797.08,41740.25816052993
+Resort Hotel,revenue,Prophet,2017-08-12,36962.19,42740.85737296041
+Resort Hotel,revenue,Prophet,2017-08-13,34506.57,40717.30085070252
+Resort Hotel,revenue,Prophet,2017-08-14,35972.94,41072.26693853678
+Resort Hotel,revenue,Prophet,2017-08-15,33798.75,40133.03893975816
+Resort Hotel,revenue,Prophet,2017-08-16,35661.96,41173.288950780385
+Resort Hotel,revenue,Prophet,2017-08-17,36090.52,41332.78041028971
+Resort Hotel,revenue,Prophet,2017-08-18,37344.73,41439.49966865092
+Resort Hotel,revenue,Prophet,2017-08-19,37692.69,42058.15772261231
+Resort Hotel,revenue,Prophet,2017-08-20,35912.07,39620.82112886964
+Resort Hotel,revenue,Prophet,2017-08-21,37276.34,39550.999745928864
+Resort Hotel,revenue,Prophet,2017-08-22,37424.43,39215.5403046048
+Resort Hotel,revenue,Prophet,2017-08-23,37589.92,38761.42284258615
+Resort Hotel,revenue,Prophet,2017-08-24,37306.45,38466.39582692807
+Resort Hotel,revenue,Prophet,2017-08-25,37126.29,38119.46164831361
+Resort Hotel,revenue,Prophet,2017-08-26,35891.25,38293.11692368185
+Resort Hotel,revenue,Prophet,2017-08-27,34394.38,35414.09133543219
+Resort Hotel,revenue,Prophet,2017-08-28,33215.19,34929.5161927925
+Resort Hotel,revenue,Prophet,2017-08-29,32169.28,34203.836179949256
+Resort Hotel,revenue,Prophet,2017-08-30,30788.8,33390.32848221637
+Resort Hotel,revenue,Prophet,2017-08-31,29082.2,32773.077271861104
+Resort Hotel,revenue,LightGBM,2017-06-03,18888.76,18426.425446498215
+Resort Hotel,revenue,LightGBM,2017-06-04,17769.27,17346.189993891658
+Resort Hotel,revenue,LightGBM,2017-06-05,16862.63,17845.284767283494
+Resort Hotel,revenue,LightGBM,2017-06-06,17947.88,17944.359239803238
+Resort Hotel,revenue,LightGBM,2017-06-07,16922.84,18162.285412091398
+Resort Hotel,revenue,LightGBM,2017-06-08,17076.0,18097.765275480524
+Resort Hotel,revenue,LightGBM,2017-06-09,17473.08,18878.422196506886
+Resort Hotel,revenue,LightGBM,2017-06-10,20871.69,18693.413835871794
+Resort Hotel,revenue,LightGBM,2017-06-11,19289.19,17765.69453091608
+Resort Hotel,revenue,LightGBM,2017-06-12,18601.25,18103.229755194694
+Resort Hotel,revenue,LightGBM,2017-06-13,18773.56,17722.047513344492
+Resort Hotel,revenue,LightGBM,2017-06-14,19959.26,17216.712881090705
+Resort Hotel,revenue,LightGBM,2017-06-15,20562.93,17942.571782566043
+Resort Hotel,revenue,LightGBM,2017-06-16,20900.5,19263.30186748861
+Resort Hotel,revenue,LightGBM,2017-06-17,21755.48,19814.864549362395
+Resort Hotel,revenue,LightGBM,2017-06-18,19380.59,19190.93034756378
+Resort Hotel,revenue,LightGBM,2017-06-19,20582.77,18722.17649146217
+Resort Hotel,revenue,LightGBM,2017-06-20,21094.0,18860.5644012299
+Resort Hotel,revenue,LightGBM,2017-06-21,21246.39,19128.987135273623
+Resort Hotel,revenue,LightGBM,2017-06-22,21646.46,19254.4281332941
+Resort Hotel,revenue,LightGBM,2017-06-23,22148.78,19197.389032101644
+Resort Hotel,revenue,LightGBM,2017-06-24,22427.78,18654.688368172716
+Resort Hotel,revenue,LightGBM,2017-06-25,19490.05,17364.905350364417
+Resort Hotel,revenue,LightGBM,2017-06-26,20356.45,18431.76405229164
+Resort Hotel,revenue,LightGBM,2017-06-27,20304.99,18630.662583341105
+Resort Hotel,revenue,LightGBM,2017-06-28,19470.25,18492.76972504735
+Resort Hotel,revenue,LightGBM,2017-06-29,20732.45,17586.563855305296
+Resort Hotel,revenue,LightGBM,2017-06-30,21576.87,19100.817274313322
+Resort Hotel,revenue,LightGBM,2017-07-01,22555.69,19041.878456490576
+Resort Hotel,revenue,LightGBM,2017-07-02,21764.07,17930.042174363778
+Resort Hotel,revenue,LightGBM,2017-07-03,22282.09,18528.49134677724
+Resort Hotel,revenue,LightGBM,2017-07-04,24008.22,18071.31531413546
+Resort Hotel,revenue,LightGBM,2017-07-05,24567.77,19680.851429553455
+Resort Hotel,revenue,LightGBM,2017-07-06,24604.04,20267.0259959147
+Resort Hotel,revenue,LightGBM,2017-07-07,25063.6,21121.918310496356
+Resort Hotel,revenue,LightGBM,2017-07-08,26211.98,21926.616009105648
+Resort Hotel,revenue,LightGBM,2017-07-09,26373.1,21987.12281828579
+Resort Hotel,revenue,LightGBM,2017-07-10,27728.33,22590.028722056682
+Resort Hotel,revenue,LightGBM,2017-07-11,28523.69,23204.329471491532
+Resort Hotel,revenue,LightGBM,2017-07-12,28306.44,25724.282720906354
+Resort Hotel,revenue,LightGBM,2017-07-13,30049.21,27244.45279725246
+Resort Hotel,revenue,LightGBM,2017-07-14,30773.670000000002,29107.03281683499
+Resort Hotel,revenue,LightGBM,2017-07-15,31635.44,29651.781439494407
+Resort Hotel,revenue,LightGBM,2017-07-16,29387.4,29703.226892046416
+Resort Hotel,revenue,LightGBM,2017-07-17,32295.12,30663.987540253394
+Resort Hotel,revenue,LightGBM,2017-07-18,32525.079999999998,30661.63070880471
+Resort Hotel,revenue,LightGBM,2017-07-19,32239.28,31374.35924796298
+Resort Hotel,revenue,LightGBM,2017-07-20,32266.98,31787.277225490136
+Resort Hotel,revenue,LightGBM,2017-07-21,32277.829999999998,32219.5205523619
+Resort Hotel,revenue,LightGBM,2017-07-22,32261.59,33155.647874412854
+Resort Hotel,revenue,LightGBM,2017-07-23,31680.15,33486.11630278881
+Resort Hotel,revenue,LightGBM,2017-07-24,34309.88,30268.932535171934
+Resort Hotel,revenue,LightGBM,2017-07-25,34239.4,30334.345202539334
+Resort Hotel,revenue,LightGBM,2017-07-26,33274.67,30555.850956139828
+Resort Hotel,revenue,LightGBM,2017-07-27,33424.3,31660.89595341826
+Resort Hotel,revenue,LightGBM,2017-07-28,33738.25,31473.86177168579
+Resort Hotel,revenue,LightGBM,2017-07-29,33174.17,33523.77510726331
+Resort Hotel,revenue,LightGBM,2017-07-30,31860.94,33114.085661432386
+Resort Hotel,revenue,LightGBM,2017-07-31,30641.67,32398.537674276467
+Resort Hotel,revenue,LightGBM,2017-08-01,35239.14,33179.95031170237
+Resort Hotel,revenue,LightGBM,2017-08-02,35948.37,33327.58312058994
+Resort Hotel,revenue,LightGBM,2017-08-03,35475.54,33766.703790863176
+Resort Hotel,revenue,LightGBM,2017-08-04,36951.71,34494.04206487811
+Resort Hotel,revenue,LightGBM,2017-08-05,36181.0,34424.59330133616
+Resort Hotel,revenue,LightGBM,2017-08-06,35927.57,34432.38827950051
+Resort Hotel,revenue,LightGBM,2017-08-07,36690.66,34542.7651496535
+Resort Hotel,revenue,LightGBM,2017-08-08,36682.97,34668.362191540415
+Resort Hotel,revenue,LightGBM,2017-08-09,36832.94,34752.393355056935
+Resort Hotel,revenue,LightGBM,2017-08-10,35791.18,34999.5661460817
+Resort Hotel,revenue,LightGBM,2017-08-11,36797.08,32236.791536946825
+Resort Hotel,revenue,LightGBM,2017-08-12,36962.19,33997.707228523825
+Resort Hotel,revenue,LightGBM,2017-08-13,34506.57,33800.270433121965
+Resort Hotel,revenue,LightGBM,2017-08-14,35972.94,30530.027724516993
+Resort Hotel,revenue,LightGBM,2017-08-15,33798.75,30304.6452626839
+Resort Hotel,revenue,LightGBM,2017-08-16,35661.96,30503.067528774376
+Resort Hotel,revenue,LightGBM,2017-08-17,36090.52,32902.226973223245
+Resort Hotel,revenue,LightGBM,2017-08-18,37344.73,32451.877732610443
+Resort Hotel,revenue,LightGBM,2017-08-19,37692.69,32111.391614982072
+Resort Hotel,revenue,LightGBM,2017-08-20,35912.07,31675.084055047653
+Resort Hotel,revenue,LightGBM,2017-08-21,37276.34,31806.061721355887
+Resort Hotel,revenue,LightGBM,2017-08-22,37424.43,32030.75839092578
+Resort Hotel,revenue,LightGBM,2017-08-23,37589.92,33741.27712517183
+Resort Hotel,revenue,LightGBM,2017-08-24,37306.45,34650.90362941302
+Resort Hotel,revenue,LightGBM,2017-08-25,37126.29,34195.304067489014
+Resort Hotel,revenue,LightGBM,2017-08-26,35891.25,31681.44257877384
+Resort Hotel,revenue,LightGBM,2017-08-27,34394.38,32428.01248317135
+Resort Hotel,revenue,LightGBM,2017-08-28,33215.19,33069.11164077285
+Resort Hotel,revenue,LightGBM,2017-08-29,32169.28,32063.363969685754
+Resort Hotel,revenue,LightGBM,2017-08-30,30788.8,28526.823327599483
+Resort Hotel,revenue,LightGBM,2017-08-31,29082.2,28684.98724646652
+Resort Hotel,revenue,Ensemble,2017-06-03,18888.76,19265.251239275756
+Resort Hotel,revenue,Ensemble,2017-06-04,17769.27,18057.99028523423
+Resort Hotel,revenue,Ensemble,2017-06-05,16862.63,18905.87307549296
+Resort Hotel,revenue,Ensemble,2017-06-06,17947.88,19384.322794033724
+Resort Hotel,revenue,Ensemble,2017-06-07,16922.84,19493.180021986765
+Resort Hotel,revenue,Ensemble,2017-06-08,17076.0,19562.2386964106
+Resort Hotel,revenue,Ensemble,2017-06-09,17473.08,20539.818585189554
+Resort Hotel,revenue,Ensemble,2017-06-10,20871.69,19942.781812474692
+Resort Hotel,revenue,Ensemble,2017-06-11,19289.19,18766.502761255917
+Resort Hotel,revenue,Ensemble,2017-06-12,18601.25,19732.55690658745
+Resort Hotel,revenue,Ensemble,2017-06-13,18773.56,19455.53568615511
+Resort Hotel,revenue,Ensemble,2017-06-14,19959.26,18883.51288852041
+Resort Hotel,revenue,Ensemble,2017-06-15,20562.93,19325.431230630515
+Resort Hotel,revenue,Ensemble,2017-06-16,20900.5,20477.638336469245
+Resort Hotel,revenue,Ensemble,2017-06-17,21755.48,20799.52403307988
+Resort Hotel,revenue,Ensemble,2017-06-18,19380.59,19647.453874189225
+Resort Hotel,revenue,Ensemble,2017-06-19,20582.77,19581.32920036649
+Resort Hotel,revenue,Ensemble,2017-06-20,21094.0,19553.57573311576
+Resort Hotel,revenue,Ensemble,2017-06-21,21246.39,19438.646734050824
+Resort Hotel,revenue,Ensemble,2017-06-22,21646.46,19010.54638987952
+Resort Hotel,revenue,Ensemble,2017-06-23,22148.78,18988.851579129114
+Resort Hotel,revenue,Ensemble,2017-06-24,22427.78,20184.390654298673
+Resort Hotel,revenue,Ensemble,2017-06-25,19490.05,19484.048134147266
+Resort Hotel,revenue,Ensemble,2017-06-26,20356.45,19654.147265654934
+Resort Hotel,revenue,Ensemble,2017-06-27,20304.99,19196.65790726557
+Resort Hotel,revenue,Ensemble,2017-06-28,19470.25,18967.616531553045
+Resort Hotel,revenue,Ensemble,2017-06-29,20732.45,19759.978802924263
+Resort Hotel,revenue,Ensemble,2017-06-30,21576.87,20604.214349748647
+Resort Hotel,revenue,Ensemble,2017-07-01,22555.69,20745.93631660479
+Resort Hotel,revenue,Ensemble,2017-07-02,21764.07,18904.737835563606
+Resort Hotel,revenue,Ensemble,2017-07-03,22282.09,20566.581510730823
+Resort Hotel,revenue,Ensemble,2017-07-04,24008.22,20793.102765496806
+Resort Hotel,revenue,Ensemble,2017-07-05,24567.77,21926.579187239535
+Resort Hotel,revenue,Ensemble,2017-07-06,24604.04,22172.540894550504
+Resort Hotel,revenue,Ensemble,2017-07-07,25063.6,23177.55556910323
+Resort Hotel,revenue,Ensemble,2017-07-08,26211.98,24107.07198283032
+Resort Hotel,revenue,Ensemble,2017-07-09,26373.1,23800.07987162697
+Resort Hotel,revenue,Ensemble,2017-07-10,27728.33,24654.77886464497
+Resort Hotel,revenue,Ensemble,2017-07-11,28523.69,25370.635261059644
+Resort Hotel,revenue,Ensemble,2017-07-12,28306.44,26692.127948665617
+Resort Hotel,revenue,Ensemble,2017-07-13,30049.21,28207.735350189752
+Resort Hotel,revenue,Ensemble,2017-07-14,30773.670000000002,30796.665000415145
+Resort Hotel,revenue,Ensemble,2017-07-15,31635.44,31604.438907258696
+Resort Hotel,revenue,Ensemble,2017-07-16,29387.4,31470.41539630424
+Resort Hotel,revenue,Ensemble,2017-07-17,32295.12,32854.64409026188
+Resort Hotel,revenue,Ensemble,2017-07-18,32525.079999999998,32585.631997303713
+Resort Hotel,revenue,Ensemble,2017-07-19,32239.28,33165.40686559472
+Resort Hotel,revenue,Ensemble,2017-07-20,32266.98,34253.975933334936
+Resort Hotel,revenue,Ensemble,2017-07-21,32277.829999999998,34685.70582410787
+Resort Hotel,revenue,Ensemble,2017-07-22,32261.59,35592.64509127675
+Resort Hotel,revenue,Ensemble,2017-07-23,31680.15,34636.423856548616
+Resort Hotel,revenue,Ensemble,2017-07-24,34309.88,33117.8861585524
+Resort Hotel,revenue,Ensemble,2017-07-25,34239.4,33314.311525106736
+Resort Hotel,revenue,Ensemble,2017-07-26,33274.67,33559.535439288746
+Resort Hotel,revenue,Ensemble,2017-07-27,33424.3,34419.769018421466
+Resort Hotel,revenue,Ensemble,2017-07-28,33738.25,34818.64818969753
+Resort Hotel,revenue,Ensemble,2017-07-29,33174.17,35783.34041202295
+Resort Hotel,revenue,Ensemble,2017-07-30,31860.94,34347.670047990716
+Resort Hotel,revenue,Ensemble,2017-07-31,30641.67,34774.27411525063
+Resort Hotel,revenue,Ensemble,2017-08-01,35239.14,35962.57831477652
+Resort Hotel,revenue,Ensemble,2017-08-02,35948.37,36378.708974278765
+Resort Hotel,revenue,Ensemble,2017-08-03,35475.54,37635.39936874021
+Resort Hotel,revenue,Ensemble,2017-08-04,36951.71,38672.91193428345
+Resort Hotel,revenue,Ensemble,2017-08-05,36181.0,38515.65358290848
+Resort Hotel,revenue,Ensemble,2017-08-06,35927.57,37828.30331145757
+Resort Hotel,revenue,Ensemble,2017-08-07,36690.66,38336.197413989095
+Resort Hotel,revenue,Ensemble,2017-08-08,36682.97,38272.8939215953
+Resort Hotel,revenue,Ensemble,2017-08-09,36832.94,38799.14845783343
+Resort Hotel,revenue,Ensemble,2017-08-10,35791.18,39225.5266414322
+Resort Hotel,revenue,Ensemble,2017-08-11,36797.08,37954.70510392892
+Resort Hotel,revenue,Ensemble,2017-08-12,36962.19,38638.04254409774
+Resort Hotel,revenue,Ensemble,2017-08-13,34506.57,38705.73322271032
+Resort Hotel,revenue,Ensemble,2017-08-14,35972.94,35959.09463554458
+Resort Hotel,revenue,Ensemble,2017-08-15,33798.75,36249.26231800847
+Resort Hotel,revenue,Ensemble,2017-08-16,35661.96,37048.07155477406
+Resort Hotel,revenue,Ensemble,2017-08-17,36090.52,38386.624400975634
+Resort Hotel,revenue,Ensemble,2017-08-18,37344.73,37812.41664395598
+Resort Hotel,revenue,Ensemble,2017-08-19,37692.69,37959.44303759089
+Resort Hotel,revenue,Ensemble,2017-08-20,35912.07,36910.458131776875
+Resort Hotel,revenue,Ensemble,2017-08-21,37276.34,37311.76028166918
+Resort Hotel,revenue,Ensemble,2017-08-22,37424.43,37342.80329878366
+Resort Hotel,revenue,Ensemble,2017-08-23,37589.92,37790.77016240743
+Resort Hotel,revenue,Ensemble,2017-08-24,37306.45,37824.29894895437
+Resort Hotel,revenue,Ensemble,2017-08-25,37126.29,37143.03381234281
+Resort Hotel,revenue,Ensemble,2017-08-26,35891.25,34999.23559736423
+Resort Hotel,revenue,Ensemble,2017-08-27,34394.38,34844.80501332811
+Resort Hotel,revenue,Ensemble,2017-08-28,33215.19,33423.99980344002
+Resort Hotel,revenue,Ensemble,2017-08-29,32169.28,32113.45287807758
+Resort Hotel,revenue,Ensemble,2017-08-30,30788.8,28944.83436339713
+Resort Hotel,revenue,Ensemble,2017-08-31,29082.2,29505.944709203526

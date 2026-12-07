@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-12-07",
+  "raw_rows": 119390,
+  "clean_rows": 119208,
+  "room_nights": 253516,
+  "realised_revenue": 25876257.83,
+  "history_start": "2015-07-01",
+  "history_end": "2017-08-31",
+  "forecast_start": "2017-09-01",
+  "forecast_end": "2017-11-29",
+  "capacity": {
+    "City Hotel": 224.0,
+    "Resort Hotel": 184.0
+  },
+  "best_model": {
+    "City Hotel|rooms_occupied": "Ensemble",
+    "Resort Hotel|rooms_occupied": "Ensemble",
+    "City Hotel|revenue": "Ensemble",
+    "Resort Hotel|revenue": "Ensemble"
+  },
+  "cancel_rate_pct": 37.07637071337494,
+  "interval_width": 0.8,
+  "evidence": {
+    "City Hotel|peak_days_>=85%": 70,
+    "City Hotel|low_days_<60%": 2,
+    "City Hotel|best_week": "04 Sep (98%)",
+    "City Hotel|weakest_week": "20 Nov (77%)",
+    "City Hotel|housekeepers_max": 17,
+    "City Hotel|housekeepers_min": 10,
+    "City Hotel|weekend_vs_weekday_rooms_%": 3.6,
+    "City Hotel|adr_peak_vs_low_month_%": 41.7,
+    "Resort Hotel|peak_days_>=85%": 70,
+    "Resort Hotel|low_days_<60%": 7,
+    "Resort Hotel|best_week": "04 Sep (98%)",
+    "Resort Hotel|weakest_week": "20 Nov (57%)",
+    "Resort Hotel|housekeepers_max": 13,
+    "Resort Hotel|housekeepers_min": 5,
+    "Resort Hotel|weekend_vs_weekday_rooms_%": 6.1,
+    "Resort Hotel|adr_peak_vs_low_month_%": 250.3,
+    "all|cancel_rate_lead_>180d_%": 57.0,
+    "all|cancel_rate_lead_<=30d_%": 18.6,
+    "all|cancel_rate_Online TA_%": 36.8,
+    "all|cancel_rate_Groups_%": 61.1,
+    "all|cancel_rate_Direct_%": 15.4,
+    "all|cancel_rate_no_deposit_%": 28.4,
+    "all|lost_revenue_cancellations_EUR_M": 16.7,
+    "all|direct_adr": 125.3,
+    "all|online_ta_adr": 115.5,
+    "all|repeat_guest_cancel_%": 14.7
+  }
+}
